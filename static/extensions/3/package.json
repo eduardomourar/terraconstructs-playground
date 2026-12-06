@@ -1,0 +1,13 @@
+{
+	"name": "playground-bootstrap",
+	"private": true,
+	"publisher": "playground",
+	"version": "0.0.1",
+	"engines": {
+		"vscode": "^1.88.0"
+	},
+	"activationEvents": [
+		"onStartupFinished"
+	],
+	"browser": "./extension.js"
+}

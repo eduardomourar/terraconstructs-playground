@@ -1,0 +1,39 @@
+{
+    "compilerOptions": {
+        "incremental": true,
+        "composite": true
+    },
+    "files": [],
+    "references": [
+        {
+            "path": "./src/common/tsconfig.watch.json"
+        },
+        {
+            "path": "./src/common/test/tsconfig.watch.json"
+        },
+        {
+            "path": "./src/common/preview2/tsconfig.watch.json"
+        },
+        {
+            "path": "./src/common/preview2/test/tsconfig.watch.json"
+        },
+        {
+            "path": "./src/common/preview3/tsconfig.watch.json"
+        },
+        {
+            "path": "./src/common/preview3/test/tsconfig.watch.json"
+        },
+        {
+            "path": "./src/web/tsconfig.watch.json"
+        },
+        {
+            "path": "./src/web/test/tsconfig.watch.json"
+        },
+        {
+            "path": "./src/desktop/tsconfig.watch.json"
+        },
+        {
+            "path": "./src/desktop/test/tsconfig.watch.json"
+        }
+    ]
+}

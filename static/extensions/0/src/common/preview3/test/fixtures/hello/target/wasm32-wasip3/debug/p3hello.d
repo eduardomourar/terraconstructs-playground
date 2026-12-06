@@ -1,0 +1,1 @@
+/Users/admin/projects/public/vscode-wasm/wasm-wasi-core-preview3/src/common/test/fixtures/hello/target/wasm32-wasip3/debug/p3hello.wasm: /Users/admin/projects/public/vscode-wasm/wasm-wasi-core-preview3/src/common/test/fixtures/hello/src/main.rs

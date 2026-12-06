@@ -1,0 +1,1 @@
+{"version":3,"file":"vscodeFileSystemDriver.d.ts","sourceRoot":"","sources":["../../src/common/vscodeFileSystemDriver.ts"],"names":[],"mappings":"AAIA,OAAO,EAAiC,GAAG,EAAE,MAAM,QAAQ,CAAC;AAW5D,OAAO,EAAmC,sBAAsB,EAAE,QAAQ,EAAiD,MAAM,gBAAgB,CAAC;AAgclJ,wBAAgB,MAAM,CAAC,QAAQ,EAAE,QAAQ,EAAE,OAAO,EAAE,GAAG,EAAE,QAAQ,GAAE,OAAe,GAAG,sBAAsB,CAge1G"}

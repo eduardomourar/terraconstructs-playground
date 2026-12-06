@@ -1,0 +1,1 @@
+{"version":3,"file":"client.d.ts","sourceRoot":"","sources":["../../src/common/client.ts"],"names":[],"mappings":"AAOA,YAAY,EAAE,WAAW,EAAE,MAAM,OAAO,CAAC;AACzC,YAAY,EAAE,cAAc,EAAE,aAAa,EAAE,MAAM,SAAS,CAAC;AAE7D,OAAO,KAAK,EAAE,WAAW,EAAE,MAAM,OAAO,CAAC;AAMzC;;;GAGG;AACH,yBAAiB,QAAQ,CAAC;IAGzB,SAAsB,IAAI,IAAI,OAAO,CAAC,WAAW,CAAC,CAUjD;CAMD"}

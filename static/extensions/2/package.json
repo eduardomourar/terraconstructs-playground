@@ -1,0 +1,28 @@
+{
+	"name": "playground-cdk",
+	"private": true,
+	"publisher": "playground",
+	"version": "0.0.1",
+	"description": "Scratch playground extension: the `cdk` Web Shell command, registered through webshell's public API instead of living inside webshell itself.",
+	"engines": {
+		"vscode": "^1.88.0"
+	},
+	"activationEvents": [
+		"onStartupFinished"
+	],
+	"extensionDependencies": [
+		"ms-vscode.webshell"
+	],
+	"browser": "./dist/extension.js",
+	"scripts": {
+		"compile": "tsc -b tsconfig.json",
+		"esbuild": "node ./bin/esbuild.js",
+		"build": "npm run compile && npm run esbuild",
+		"build:cdk": "bash ./bin/build-cdk-preview2.sh",
+		"build:cli": "bash ./bin/build-aws-cli-preview2.sh",
+		"build:tsc": "bash ./bin/build-tsc-preview1.sh",
+		"build:tofu": "bash ./bin/build-tofu-preview3.sh",
+		"build:cdktn": "bash ./bin/build-terraconstructs-preview2.sh",
+		"build:emulator": "node ./bin/build-emulator.js"
+	}
+}

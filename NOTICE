@@ -1,0 +1,14 @@
+This build vendors components from several projects.
+
+- VS Code for the Web, the `webshell` and `wasm-wasi-core` extensions
+  (static/build/, static/extensions/0/, static/extensions/1/):
+  Copyright (c) Microsoft Corporation. MIT License. See the LICENSE.md and
+  ThirdPartyNotices.txt files under each extension's own directory.
+- OpenTofu (static/extensions/2/wasm/tofu-preview3/): Copyright (c) The
+  OpenTofu Authors, Copyright (c) 2014 HashiCorp, Inc. Mozilla Public
+  License, version 2.0. This build vendors a patched fork; the patched
+  source is not yet published.
+- TerraConstructs (static/extensions/2/wasm/terraconstructs-preview2/):
+  Apache License 2.0.
+- AWS Emulator (static/extensions/2/emulator/): CC0 1.0 Universal, except
+  its vendor/ directory, which is Apache License 2.0.
