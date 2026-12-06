@@ -274,10 +274,28 @@ class LocalStorageURLCallbackProvider {
         throw new Error('Missing web configuration element');
     }
     const config = JSON.parse(configElementAttribute);
-    create(window.document.body, {
+    const workbenchPromise = create(window.document.body, {
         ...config,
         workspaceProvider: WorkspaceProvider.create(config),
         urlCallbackProvider: new LocalStorageURLCallbackProvider(config.callbackRoute)
+    });
+
+    // Lets the embedding page (the workshop's persistent playground panel)
+    // tell this already-running VS Code session which file to open, instead
+    // of reloading the iframe on every workshop page navigation.
+    //
+    // This does NOT call the embedder's `commands.executeCommand('vscode.open', ...)`
+    // API - that reproducibly throws ("Unexpected model for TextResourceEditorInput")
+    // in this build, regardless of URI shape, retries, or priming an editor group
+    // first, even though the exact same file opens fine via a real Explorer click.
+    // Relaying the request to a real extension instead, which opens it with
+    // vscode.window.showTextDocument (the same well-worn API manual opens use),
+    // works reliably. The extension host is a Web Worker with no window/postMessage,
+    // so the relay is a BroadcastChannel - available to both this page and the worker.
+    const playgroundChannel = new BroadcastChannel('playground');
+    window.addEventListener('message', (event) => {
+        if (event.data?.type !== 'playground:open-file' || typeof event.data.path !== 'string') return;
+        playgroundChannel.postMessage({ type: 'open-file', path: event.data.path });
     });
 })();
 </script>

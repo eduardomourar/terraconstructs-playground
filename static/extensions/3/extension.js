@@ -7,9 +7,6 @@ async function activate() {
 	// await vscode.workspace.getConfiguration().update('window.menuBarVisibility', 'classic', vscode.ConfigurationTarget.Global);
 	await vscode.workspace.getConfiguration().update('window.menuBarVisibility', 'hidden', vscode.ConfigurationTarget.Global);
 	await vscode.workspace.getConfiguration().update('workbench.startupEditor', 'none', vscode.ConfigurationTarget.Global);
-	await vscode.workspace.getConfiguration().update('chat.disableAIFeatures', true, vscode.ConfigurationTarget.Global);
-	await vscode.workspace.getConfiguration().update('chat.plugins.enabled', false, vscode.ConfigurationTarget.Global);
-	await vscode.workspace.getConfiguration().update('workbench.enableExperiments', false, vscode.ConfigurationTarget.Global);
 
 	// `vscode.commands.getCommands()` never lists a contributed command
 	// before its owning extension has activated - there's no stub

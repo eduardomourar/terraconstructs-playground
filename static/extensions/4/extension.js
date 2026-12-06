@@ -166,6 +166,25 @@ function activate(context) {
 	const provider = new MemFS();
 	provider.seed(WORKSHOP_SEED);
 	context.subscriptions.push(vscode.workspace.registerFileSystemProvider('memfs', provider, { isCaseSensitive: true }));
+
+	// Relays "open this file" requests from the embedding page (see index.html)
+	// into the real vscode.window.showTextDocument API. Not the embedder's own
+	// commands.executeCommand('vscode.open', ...), which reproducibly fails for
+	// memfs: resources in this build - this extension-side path is the same one
+	// a real Explorer click uses, and that always works.
+	try {
+		const channel = new BroadcastChannel('playground');
+		channel.onmessage = (event) => {
+			if (event.data?.type !== 'open-file' || typeof event.data.path !== 'string') return;
+			const uri = vscode.Uri.parse('memfs:/workspace/' + event.data.path);
+			vscode.window.showTextDocument(uri).then(undefined, (e) => {
+				console.error('playground: could not open', event.data.path, e);
+			});
+		};
+		context.subscriptions.push({ dispose: () => channel.close() });
+	} catch (e) {
+		console.error('playground: BroadcastChannel setup failed', e);
+	}
 }
 
 module.exports = { activate };
