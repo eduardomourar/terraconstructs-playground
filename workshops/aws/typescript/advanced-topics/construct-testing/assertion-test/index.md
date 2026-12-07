@@ -1,0 +1,509 @@
+Source: https://terraconstructs.dev/workshops/aws/typescript/advanced-topics/construct-testing/assertion-test/
+
+TerraConstructs - AWS Intro Workshop
+
+[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)
+
+- [Prerequisites](/terraconstructs-website/workshops/aws/prerequisites/)
+
+- [TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)
+
+  - [New Project](/terraconstructs-website/workshops/aws/typescript/create-project/)
+
+  - [Hello, CDKTN!](/terraconstructs-website/workshops/aws/typescript/hello-cdk/)
+
+  - [Writing constructs](/terraconstructs-website/workshops/aws/typescript/hit-counter/)
+
+  - [Using construct libraries](/terraconstructs-website/workshops/aws/typescript/table-viewer/)
+
+  - [Clean up](/terraconstructs-website/workshops/aws/typescript/cleanups/)
+
+  - [Advanced Topics](/terraconstructs-website/workshops/aws/typescript/advanced-topics/)
+
+    - [Testing Constructs](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/)
+
+      - [Assertion Tests](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/assertion-test/)
+      - [Validation Tests](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/validation-tests/)
+      - [Snapshot Tests](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/snapshot-tests/)
+      - [Terraform Matchers](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/terraform-matchers/)
+      - [Integration Tests](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/integration-tests/)
+
+    - [Publish your construct](/terraconstructs-website/workshops/aws/typescript/advanced-topics/publishing-constructs/)
+
+    - [Debugging constructs](/terraconstructs-website/workshops/aws/typescript/advanced-topics/debugging/)
+
+- [Congrats!](/terraconstructs-website/workshops/aws/conclusion/)
+
+[Workshops](/terraconstructs-website/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)[TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)[Advanced Topics](/terraconstructs-website/workshops/aws/typescript/advanced-topics/)[Testing Constructs](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/)
+
+# Assertion Tests
+
+On this page
+
+- [Fine-Grained Assertion Tests](#fine-grained-assertion-tests)
+- [Create a test for the DynamoDB table](#create-a-test-for-the-dynamodb-table)
+- [Why stack.prepareStack()?](#why-stackpreparestack)
+- [Create a test for the Lambda function](#create-a-test-for-the-lambda-function)
+
+## Fine-Grained Assertion Tests
+
+## Create a test for the DynamoDB table
+
+This section assumes that you have [created the hit counter construct](/terraconstructs-website/workshops/aws/typescript/hit-counter/)
+
+Our `HitCounter` construct creates a simple DynamoDB table. Lets create a test that validates that the table is getting created.
+
+If `cdktn init` created a test directory for you, then you should have a `__tests__/main-test.ts` file. Delete this file.
+
+First, let's add `@cdktn/provider-aws` as a Dev dependency
+
+```
+pnpm add -D @cdktn/provider-aws@^26.0.0
+```
+
+If you do not already have a `__tests__` directory (usually created automatically when you run `cdktn init`), then create a `__tests__` directory at the same level as `main.ts` and then create a file called `hitcounter.test.ts` with the following code.
+
+```
+/* eslint-disable import/no-extraneous-dependencies */
+import { DynamodbTable as DynamodbTableL1 } from "@cdktn/provider-aws/lib/dynamodb-table";
+import { App, Testing } from "cdktn";
+import "cdktn/lib/testing/adapters/jest";
+import { AwsStack } from "terraconstructs/lib/aws/aws-stack";
+import { Code, LambdaFunction, Runtime } from "terraconstructs/lib/aws/compute";
+import { HitCounter } from "../lib/hitcounter";
+
+const defaultAwsStackProps = {
+  environmentName: "test",
+  gridUUID: "test-uuid",
+  providerConfig: { region: "us-east-1" },
+  gridBackendConfig: {
+    address: "http://localhost:3000",
+  },
+};
+
+describe("HitCounter", () => {
+  let app: App;
+  let stack: AwsStack;
+
+  // Test set up
+  beforeEach(() => {
+    app = Testing.app();
+    stack = new AwsStack(app, "test", defaultAwsStackProps);
+  });
+
+  test("DynamoDB Table Created", () => {
+    // WHEN
+    new HitCounter(stack, "MyTestConstruct", {
+      downstream: new LambdaFunction(stack, "TestFunction", {
+        runtime: Runtime.NODEJS_24_X,
+        handler: "hello.handler",
+        code: Code.fromAsset("lambda"),
+      }),
+    });
+
+    // THEN
+    stack.prepareStack(); // required by terraconstructs
+    const template = Testing.synth(stack);
+    expect(template).toHaveResource(DynamodbTableL1);
+  });
+});
+```
+
+This test is simply testing to ensure that the synthesized stack includes a DynamoDB table **L1 resource**.
+
+Constructs are differentiated by levels, L1 indicating the lowest level at the "provider resource level".
+
+TerraConstructs, combines multiple L1 Constructs into L2 Constructs exposing a more intuitive UX.
+
+Jest and ES modules
+
+On the workshop box, the `jest.config.js` that `cdktn init` writes is already patched, so you can skip this.
+
+On your own machine, the test fails with `Must use import to load ES Module ... change-case/dist/index.js`. terraconstructs 0.2.21 bundles `change-case` 5, which is ESM-only, and Jest runs the tests as CommonJS. Let ts-jest compile `change-case` too by setting these two options in `jest.config.js` (both are commented out in the generated file):
+
+```
+  transformIgnorePatterns: ["/node_modules/(?!.*change-case/)"],
+  transform: {
+    "^.+\\.ts$": "ts-jest",
+    "^.+\\.js$": ["ts-jest", { tsconfig: { allowJs: true, rootDir: "/" }, useESM: false }],
+  },
+```
+
+`rootDir: "/"` is needed, otherwise TypeScript 6 stops with error TS5011. The same change is available as a patch on the workshop box at `/opt/workshop/patches/jest-config-esm.patch`; apply it from your project directory with `patch -p1 < jest-config-esm.patch`.
+
+Run the test.
+
+```
+$ pnpm run test
+```
+
+You should see output like this:
+
+```
+$ pnpm run test
+
+> cdk-workshop@0.1.0 test /home/cdk-workshop
+> jest
+
+ PASS  __tests__/hitcounter.test.ts (5.371 s)
+  HitCounter
+    ✓ DynamoDB Table Created (112 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       1 passed, 1 total
+Snapshots:   0 total
+Time:        5.467 s, estimated 6 s
+```
+
+## Why `stack.prepareStack()`?
+
+Some TerraConstructs resources are not created in the constructor, but later, while the stack is prepared for synthesis. The IAM role policy behind `table.grantReadWriteData(this.handler)` in the `HitCounter` is one of them. `cdktn synth` prepares every stack for you; `Testing.synth` does not, so a test has to call `stack.prepareStack()` itself. Without it, those resources are missing from the output and your assertions check a stack that is not the one you deploy.
+
+You can see this for yourself. Add the AWS provider's `IamRolePolicy` L1 to the imports:
+
+```
+import { IamRolePolicy } from "@cdktn/provider-aws/lib/iam-role-policy";
+```
+
+and add one more line at the end of the `DynamoDB Table Created` test:
+
+```
+    stack.prepareStack(); // required by terraconstructs
+    const template = Testing.synth(stack);
+    expect(template).toHaveResource(DynamodbTableL1);
+    expect(template).toHaveResource(IamRolePolicy);
+```
+
+Run `pnpm run test`: it passes. Now comment out the `stack.prepareStack();` line and run it again. The policy is gone:
+
+```
+  ● HitCounter › DynamoDB Table Created
+
+    Expected aws_iam_role_policy with properties {} to be present in synthesized stack.
+    Found no aws_iam_role_policy resources instead
+
+      41 |     const template = Testing.synth(stack);
+      42 |     expect(template).toHaveResource(DynamodbTableL1);
+    > 43 |     expect(template).toHaveResource(IamRolePolicy);
+         |                      ^
+```
+
+The table assertion still passes, because the table is created in the constructor. That is why a missing `prepareStack()` is easy to overlook. Put the `stack.prepareStack();` line back, and remove the `IamRolePolicy` line and its import again before you continue.
+
+Keep the backend in the test stack
+
+`prepareStack()` also makes sure the stack has a backend. The test stack sets `gridBackendConfig`, so it keeps that one. Without it, `prepareStack()` adds a local backend with the absolute path of your project, for example `"path": "/home/project/cdk-workshop/terraform.test.tfstate"`, and the synthesized output would differ from one machine to the next.
+
+## Create a test for the Lambda function
+
+Now lets add another test, this time for the Lambda function that the `HitCounter` construct creates. This time in addition to testing that the Lambda function is created, we also want to test that it is created with the two environment variables `DOWNSTREAM_FUNCTION_NAME` & `HITS_TABLE_NAME`.
+
+Add another test below the DynamoDB test. If you remember, when we created the lambda function the environment variable values were references to other constructs.
+
+```
+this.handler = new lambda.Function(this, 'HitCounterHandler', {
+  runtime: lambda.Runtime.NODEJS_24_X,
+  handler: 'hitcounter.handler',
+  code: lambda.Code.fromAsset('lambda'),
+  environment: {
+    DOWNSTREAM_FUNCTION_NAME: props.downstream.functionName,
+    HITS_TABLE_NAME: table.tableName
+  }
+});
+```
+
+At this point we don't really know what the value of the `functionName` or `tableName` will be since the CDK will calculate a hash to append to the end of the name of the constructs, so we will just use a dummy value for now. Once we run the test it will fail and show us the expected value.
+
+Add import for the Terraform AWS Provider `LambdaFunction` L1 resource as well (this L1 conflicts with TerraConstructs L2!):
+
+```
+import { LambdaFunction as LambdaFunctionL1 } from "@cdktn/provider-aws/lib/lambda-function";
+```
+
+Create a new test in `hitcounter.test.ts` with the below code:
+
+```
+  test('Lambda Has Environment Variables', () => {
+    // WHEN
+    new HitCounter(stack, 'MyTestConstruct', {
+      downstream:  new LambdaFunction(stack, 'TestFunction', {
+        runtime: Runtime.NODEJS_24_X,
+        handler: 'hello.handler',
+        code: Code.fromAsset('lambda')
+      })
+    });
+
+    // THEN
+    stack.prepareStack(); // required by terraconstructs
+    const template = Testing.synth(stack);
+    expect(template).toHaveResourceWithProperties(LambdaFunctionL1, {
+      environment: {
+        variables: {
+          DOWNSTREAM_FUNCTION_NAME: "\${aws_lambda_function.TestFunction_XXXX.function_name}",
+          HITS_TABLE_NAME: "\${aws_dynamodb_table.MyTestConstruct_Hits_YYYY.name}"
+        }
+      }
+    });
+  });
+```
+
+Save the file and run the test again.
+
+```
+$ pnpm run test
+```
+
+This time the test should fail and you should be able to grab the correct value for the variables from the expected output.
+
+```
+$ pnpm run test
+
+> cdk-workshop@0.1.0 test /home/cdk-workshop
+> jest
+ FAIL  __tests__/hitcounter.test.ts (5.479 s)
+  HitCounter
+    ✓ DynamoDB Table Created (113 ms)
+    ✕ Lambda Has Environment Variables (26 ms)
+
+  ● HitCounter › Lambda Has Environment Variables
+
+    Expected aws_lambda_function with properties {"environment":{"variables":{"DOWNSTREAM_FUNCTION_NAME":"${aws_lambda_function.TestFunction_XXXX.function_name}","HITS_TABLE_NAME":"${aws_dynamodb_table.MyTestConstruct_Hits_YYYY.name}"}}} to be present in synthesized stack.
+    Found 2 aws_lambda_function resources instead:
+    [
+      {
+        # ...
+        "environment": {
+          "variables": {
+            "DOWNSTREAM_FUNCTION_NAME": "${aws_lambda_function.TestFunction_22AD90FC.function_name}",
+            "HITS_TABLE_NAME": "${aws_dynamodb_table.MyTestConstruct_Hits_24A357F0.name}"
+          }
+        },
+        "function_name": "test-uuid-testMyTesctHitCounterHandler",
+        # ...
+      },
+      {
+        # ...
+      }
+    ]
+
+      56 |     stack.prepareStack(); // required by terraconstructs
+      57 |     const template = Testing.synth(stack);
+    > 58 |     expect(template).toHaveResourceWithProperties(LambdaFunctionL1, {
+         |                      ^
+      59 |         environment: {
+      60 |             "variables": {
+      61 |               "DOWNSTREAM_FUNCTION_NAME": "\${aws_lambda_function.TestFunction_XXXX.function_name}",
+
+      at Object.<anonymous> (__tests__/hitcounter.test.ts:58:22)
+
+Test Suites: 1 failed, 1 total
+Tests:       1 failed, 1 passed, 2 total
+Snapshots:   0 total
+Time:        5.577 s, estimated 6 s
+Ran all test suites.
+```
+
+Grab the real values for the environment variables and update your test
+
+```
+  test('Lambda Has Environment Variables', () => {
+    // WHEN
+    new HitCounter(stack, 'MyTestConstruct', {
+      downstream:  new LambdaFunction(stack, 'TestFunction', {
+        runtime: Runtime.NODEJS_24_X,
+        handler: 'hello.handler',
+        code: Code.fromAsset('lambda')
+      })
+    });
+
+    // THEN
+    stack.prepareStack(); // required by terraconstructs
+    const template = Testing.synth(stack);
+    expect(template).toHaveResourceWithProperties(LambdaFunctionL1, {
+      environment: {
+        variables: {
+          DOWNSTREAM_FUNCTION_NAME: "VALUE_GOES_HERE",
+          HITS_TABLE_NAME: "VALUE_GOES_HERE"
+        }
+      }
+    });
+  });
+```
+
+Now run the test again. This time is should pass.
+
+```
+$ pnpm run test
+```
+
+You should see output like this:
+
+```
+$ pnpm run test
+
+> cdk-workshop@0.1.0 test /home/cdk-workshop
+> jest
+
+ PASS  __tests__/hitcounter.test.ts
+  HitCounter
+    ✓ DynamoDB Table Created (101 ms)
+    ✓ Lambda Has Environment Variables (24 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       2 passed, 2 total
+Snapshots:   0 total
+Time:        3.692 s, estimated 4 s
+Ran all test suites.
+```
+
+You can also apply TDD (Test Driven Development) to developing CDK Constructs. For a very simple example, lets add a new requirement that our DynamoDB table be encrypted.
+
+First we'll update the test to reflect this new requirement.
+
+```
+  test("DynamoDB Table Created", () => {
+    // WHEN
+    new HitCounter(stack, "MyTestConstruct", {
+      downstream: new LambdaFunction(stack, "TestFunction", {
+        runtime: Runtime.NODEJS_24_X,
+        handler: "hello.handler",
+        code: Code.fromAsset("lambda"),
+      }),
+    });
+
+    // THEN
+    stack.prepareStack(); // required by terraconstructs
+    const template = Testing.synth(stack);
+    expect(template).toHaveResourceWithProperties(DynamodbTableL1, {
+      "server_side_encryption": {
+        "enabled": true
+      },
+    });
+  });
+```
+
+Now run the test, which should fail.
+
+```
+$ pnpm run test
+
+> cdk-workshop@0.1.0 test /home/cdk-workshop
+> jest
+ FAIL  __tests__/hitcounter.test.ts (5.446 s)
+  HitCounter
+    ✕ DynamoDB Table Created (109 ms)
+    ✓ Lambda Has Environment Variables (24 ms)
+
+  ● HitCounter › DynamoDB Table Created
+
+    Expected aws_dynamodb_table with properties {"server_side_encryption":{"enabled":true}} to be present in synthesized stack.
+    Found 1 aws_dynamodb_table resources instead:
+    [
+      {
+        "attribute": [
+          {
+            "name": "path",
+            "type": "S"
+          }
+        ],
+        "billing_mode": "PROVISIONED",
+        "hash_key": "path",
+        "name": "testMyTestConstructHitsF4EF9DA1",
+        "read_capacity": 5,
+        "tags": {
+          "Name": "test-Hits",
+          "grid:EnvironmentName": "test",
+          "grid:UUID": "test-uuid"
+        },
+        "write_capacity": 5
+      }
+    ]
+
+      40 |     stack.prepareStack(); // required by terraconstructs
+      41 |     const template = Testing.synth(stack);
+    > 42 |     expect(template).toHaveResourceWithProperties(DynamodbTableL1, {
+         |                      ^
+      43 |       "server_side_encryption": {
+      44 |         "enabled": true
+      45 |       },
+
+      at Object.<anonymous> (__tests__/hitcounter.test.ts:42:22)
+
+Test Suites: 1 failed, 1 total
+Tests:       1 failed, 1 passed, 2 total
+Snapshots:   0 total
+Time:        5.542 s
+Ran all test suites.
+```
+
+Now lets fix the broken test. Update the hitcounter code to enable encryption by default.
+
+```
+import { Construct } from "constructs";
+import {
+  Code,
+  LambdaFunction,
+  IFunction,
+  Runtime,
+} from "terraconstructs/lib/aws/compute";
+import { AttributeType, Table, TableEncryption } from "terraconstructs/lib/aws/storage";
+
+export interface HitCounterProps {
+  /** the function for which we want to count url hits **/
+  downstream: IFunction;
+}
+
+export class HitCounter extends Construct {
+  /** allows accessing the counter function */
+  public readonly handler: LambdaFunction;
+
+  constructor(scope: Construct, id: string, props: HitCounterProps) {
+    super(scope, id);
+
+    const table = new Table(this, "Hits", {
+      partitionKey: { name: "path", type: AttributeType.STRING },
+      encryption: TableEncryption.AWS_MANAGED
+    });
+
+    this.handler = new LambdaFunction(this, "HitCounterHandler", {
+      runtime: Runtime.NODEJS_24_X,
+      handler: "hitcounter.handler",
+      code: Code.fromAsset("lambda"),
+      environment: {
+        DOWNSTREAM_FUNCTION_NAME: props.downstream.functionName,
+        HITS_TABLE_NAME: table.tableName,
+      },
+    });
+
+    // grant the lambda role read/write permissions to our table
+    table.grantReadWriteData(this.handler);
+
+    // grant the lambda role invoke permissions to the downstream function
+    props.downstream.grantInvoke(this.handler);
+  }
+}
+```
+
+Now run the test again, which should now pass.
+
+```
+pnpm run test
+
+> cdk-workshop@0.1.0 test /home/cdk-workshop
+> jest
+
+ PASS  __tests__/hitcounter.test.ts
+  HitCounter
+    ✓ DynamoDB Table Created (102 ms)
+    ✓ Lambda Has Environment Variables (23 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       2 passed, 2 total
+Snapshots:   0 total
+Time:        3.714 s, estimated 6 s
+Ran all test suites.
+```
+
+[PreviousTesting Constructs](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/)[NextValidation Tests](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/validation-tests/)
+
+[Edit this page](https://github.com/terraconstructs/website/edit/main/content/workshops/en/aws/20-typescript/70-advanced-topics/100-construct-testing/1000-assertion-test.mdx)

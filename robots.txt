@@ -1,0 +1,11 @@
+User-Agent: *
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+Allow: /
+
+User-Agent: SemrushBot
+User-Agent: AhrefsBot
+User-Agent: MJ12bot
+Disallow: /
+
+Host: terraconstructs.dev
+Sitemap: https://terraconstructs.dev/sitemap.xml

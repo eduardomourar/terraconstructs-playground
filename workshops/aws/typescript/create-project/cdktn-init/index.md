@@ -1,0 +1,152 @@
+Source: https://terraconstructs.dev/workshops/aws/typescript/create-project/cdktn-init/
+
+TerraConstructs - AWS Intro Workshop
+
+[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)
+
+- [Prerequisites](/terraconstructs-website/workshops/aws/prerequisites/)
+
+- [TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)
+
+  - [New Project](/terraconstructs-website/workshops/aws/typescript/create-project/)
+
+    - [CDKTN init](/terraconstructs-website/workshops/aws/typescript/create-project/cdktn-init/)
+    - [Project structure](/terraconstructs-website/workshops/aws/typescript/create-project/structure/)
+    - [TerraConstructs](/terraconstructs-website/workshops/aws/typescript/create-project/terraconstructs/)
+    - [CDKTN synth](/terraconstructs-website/workshops/aws/typescript/create-project/synth/)
+    - [CDKTN deploy](/terraconstructs-website/workshops/aws/typescript/create-project/deploy/)
+
+  - [Hello, CDKTN!](/terraconstructs-website/workshops/aws/typescript/hello-cdk/)
+
+  - [Writing constructs](/terraconstructs-website/workshops/aws/typescript/hit-counter/)
+
+  - [Using construct libraries](/terraconstructs-website/workshops/aws/typescript/table-viewer/)
+
+  - [Clean up](/terraconstructs-website/workshops/aws/typescript/cleanups/)
+
+  - [Advanced Topics](/terraconstructs-website/workshops/aws/typescript/advanced-topics/)
+
+- [Congrats!](/terraconstructs-website/workshops/aws/conclusion/)
+
+[Workshops](/terraconstructs-website/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)[TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)[New Project](/terraconstructs-website/workshops/aws/typescript/create-project/)
+
+# CDKTN init
+
+On this page
+
+- [Create project directory](#create-project-directory)
+- [CDKTN init](#cdktn-init)
+- [See Also](#see-also)
+
+## Create project directory
+
+Create an empty directory on your system:
+
+```
+mkdir cdk-workshop && cd cdk-workshop
+```
+
+## CDKTN init
+
+We will use `cdktn init` to create a new TypeScript CDKTN project:
+
+```
+cdktn init --template=typescript-pnpm --local
+```
+
+This workshop uses the pnpm project template. `npm` remains the default for `cdktn init`; selecting `typescript-pnpm` makes the generated project use pnpm and creates its pnpm workspace configuration.
+
+Output should look like this (you can safely ignore warnings about initialization of a git repository, this probably means you don't have git installed, which is fine for this workshop):
+
+```
+Note: By supplying '--local' option you have chosen local storage mode
+for storing the state of your stack. This means that your Terraform state
+file will be stored locally on disk in a file 'terraform.<STACK NAME>.tfstate'
+in the root of your project.
+
+? Project Name (cdk-workshop)
+```
+
+Workshops ran on shared AWS Accounts must use unique `Project Name` for each attendee to avoid name conflicts.
+
+Confirm the prompts:
+
+- Project Name `↩`
+
+- Project Description `↩`
+
+- Do you want to start from an existing Terraform project? `↩`
+
+- Do you want to send crash reports to the CDKTN team? `↩`
+
+  Refer to [crash reporting](https://cdktn.io/docs/telemetry#crash-reporting) for more information
+
+- Help us prioritize features and bolster regression tests: send anonymous usage telemetry? `Yes`
+
+  It covers which commands you run, your language, tooling versions and platform; never your code, paths or resource names. See [telemetry](https://cdktn.io/docs/telemetry).
+
+- What providers do you want to use? `↩` (none)
+
+```
+========================================================================================================
+
+  Your CDKTN TypeScript project is ready!
+
+  cat help                Print this message
+
+  Compile:
+    pnpm run get           Import/update Terraform providers and modules (you should check-in this directory)
+    pnpm run compile       Compile typescript code to javascript (or "pnpm run watch")
+    pnpm run watch         Watch for changes and compile typescript in the background
+    pnpm run build         Compile typescript
+
+  Synthesize:
+    cdktn synth [stack]   Synthesize Terraform resources from stacks to cdktf.out/ (ready for 'terraform apply')
+
+  Diff:
+    cdktn diff [stack]    Perform a diff (terraform plan) for the given stack
+
+  Deploy:
+    cdktn deploy [stack]  Deploy the given stack
+
+  Destroy:
+    cdktn destroy [stack] Destroy the stack
+
+  Test:
+    pnpm run test        Runs unit tests (edit __tests__/main-test.ts to add your own tests)
+    pnpm run test:watch  Watches the tests and reruns them on change
+
+  Upgrades:
+    pnpm run upgrade        Upgrade cdktn modules to latest version
+    pnpm run upgrade:next   Upgrade cdktn modules to latest "@next" version (last commit)
+
+ Use Providers:
+
+  You can add prebuilt providers (if available) or locally generated ones using the add command:
+
+  cdktn provider add "aws@~>3.0" null kreuzwerker/docker
+
+  You can find all prebuilt providers on npm: https://www.npmjs.com/search?q=keywords:cdktn
+  You can also install these providers directly through pnpm:
+
+  pnpm add @cdktn/provider-aws
+  pnpm add @cdktn/provider-google
+  pnpm add @cdktn/provider-azurerm
+  pnpm add @cdktn/provider-docker
+  pnpm add @cdktn/provider-github
+  pnpm add @cdktn/provider-null
+
+  You can also build any module or provider locally. Learn more https://cdktn.io/docs/concepts/providers
+
+========================================================================================================
+```
+
+As you can see, it shows us a bunch of useful commands to get us started.
+
+## See Also
+
+- [CDKTN Command Line Toolkit (cdktn) in the CDKTN Documentation](https://cdktn.io/docs)
+
+[PreviousNew Project](/terraconstructs-website/workshops/aws/typescript/create-project/)[NextProject structure](/terraconstructs-website/workshops/aws/typescript/create-project/structure/)
+
+[Edit this page](https://github.com/terraconstructs/website/edit/main/content/workshops/en/aws/20-typescript/20-create-project/100-cdktn-init.mdx)
