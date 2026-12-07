@@ -2,22 +2,22 @@ Source: https://terraconstructs.dev/workshops/aws/typescript/cleanups/
 
 TerraConstructs - AWS Intro Workshop
 
-[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)
+[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)
 
-- [Prerequisites](/terraconstructs-website/workshops/aws/prerequisites/)
+- [Prerequisites](/terraconstructs-playground/workshops/aws/prerequisites/)
 
-- [TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)
+- [TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)
 
-  - [New Project](/terraconstructs-website/workshops/aws/typescript/create-project/)
-  - [Hello, CDKTN!](/terraconstructs-website/workshops/aws/typescript/hello-cdk/)
-  - [Writing constructs](/terraconstructs-website/workshops/aws/typescript/hit-counter/)
-  - [Using construct libraries](/terraconstructs-website/workshops/aws/typescript/table-viewer/)
-  - [Clean up](/terraconstructs-website/workshops/aws/typescript/cleanups/)
-  - [Advanced Topics](/terraconstructs-website/workshops/aws/typescript/advanced-topics/)
+  - [New Project](/terraconstructs-playground/workshops/aws/typescript/create-project/)
+  - [Hello, CDKTN!](/terraconstructs-playground/workshops/aws/typescript/hello-cdk/)
+  - [Writing constructs](/terraconstructs-playground/workshops/aws/typescript/hit-counter/)
+  - [Using construct libraries](/terraconstructs-playground/workshops/aws/typescript/table-viewer/)
+  - [Clean up](/terraconstructs-playground/workshops/aws/typescript/cleanups/)
+  - [Advanced Topics](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/)
 
-- [Congrats!](/terraconstructs-website/workshops/aws/conclusion/)
+- [Congrats!](/terraconstructs-playground/workshops/aws/conclusion/)
 
-[Workshops](/terraconstructs-website/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)[TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)
+[Workshops](/terraconstructs-playground/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)[TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)
 
 # Clean up
 
@@ -57,6 +57,6 @@ cdk-workshop  - url                   = "https://1wtlltjta4.execute-api.us-east-
 
 Select `Approve` and you'll see your stack being destroyed.
 
-[PreviousExtra credit](/terraconstructs-website/workshops/aws/typescript/table-viewer/extra-credit/)[NextAdvanced Topics](/terraconstructs-website/workshops/aws/typescript/advanced-topics/)
+[PreviousExtra credit](/terraconstructs-playground/workshops/aws/typescript/table-viewer/extra-credit/)[NextAdvanced Topics](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/)
 
 [Edit this page](https://github.com/terraconstructs/website/edit/main/content/workshops/en/aws/20-typescript/60-cleanups/index.mdx)

@@ -2,35 +2,35 @@ Source: https://terraconstructs.dev/workshops/aws/typescript/hit-counter/use/
 
 TerraConstructs - AWS Intro Workshop
 
-[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)
+[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)
 
-- [Prerequisites](/terraconstructs-website/workshops/aws/prerequisites/)
+- [Prerequisites](/terraconstructs-playground/workshops/aws/prerequisites/)
 
-- [TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)
+- [TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)
 
-  - [New Project](/terraconstructs-website/workshops/aws/typescript/create-project/)
+  - [New Project](/terraconstructs-playground/workshops/aws/typescript/create-project/)
 
-  - [Hello, CDKTN!](/terraconstructs-website/workshops/aws/typescript/hello-cdk/)
+  - [Hello, CDKTN!](/terraconstructs-playground/workshops/aws/typescript/hello-cdk/)
 
-  - [Writing constructs](/terraconstructs-website/workshops/aws/typescript/hit-counter/)
+  - [Writing constructs](/terraconstructs-playground/workshops/aws/typescript/hit-counter/)
 
-    - [Define the HitCounter API](/terraconstructs-website/workshops/aws/typescript/hit-counter/api/)
-    - [Hit counter handler](/terraconstructs-website/workshops/aws/typescript/hit-counter/handler/)
-    - [Define resources](/terraconstructs-website/workshops/aws/typescript/hit-counter/resources/)
-    - [Use the hit counter](/terraconstructs-website/workshops/aws/typescript/hit-counter/use/)
-    - [CloudWatch Logs](/terraconstructs-website/workshops/aws/typescript/hit-counter/logs/)
-    - [Granting permissions](/terraconstructs-website/workshops/aws/typescript/hit-counter/permissions/)
-    - [Test the hit counter](/terraconstructs-website/workshops/aws/typescript/hit-counter/test/)
+    - [Define the HitCounter API](/terraconstructs-playground/workshops/aws/typescript/hit-counter/api/)
+    - [Hit counter handler](/terraconstructs-playground/workshops/aws/typescript/hit-counter/handler/)
+    - [Define resources](/terraconstructs-playground/workshops/aws/typescript/hit-counter/resources/)
+    - [Use the hit counter](/terraconstructs-playground/workshops/aws/typescript/hit-counter/use/)
+    - [CloudWatch Logs](/terraconstructs-playground/workshops/aws/typescript/hit-counter/logs/)
+    - [Granting permissions](/terraconstructs-playground/workshops/aws/typescript/hit-counter/permissions/)
+    - [Test the hit counter](/terraconstructs-playground/workshops/aws/typescript/hit-counter/test/)
 
-  - [Using construct libraries](/terraconstructs-website/workshops/aws/typescript/table-viewer/)
+  - [Using construct libraries](/terraconstructs-playground/workshops/aws/typescript/table-viewer/)
 
-  - [Clean up](/terraconstructs-website/workshops/aws/typescript/cleanups/)
+  - [Clean up](/terraconstructs-playground/workshops/aws/typescript/cleanups/)
 
-  - [Advanced Topics](/terraconstructs-website/workshops/aws/typescript/advanced-topics/)
+  - [Advanced Topics](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/)
 
-- [Congrats!](/terraconstructs-website/workshops/aws/conclusion/)
+- [Congrats!](/terraconstructs-playground/workshops/aws/conclusion/)
 
-[Workshops](/terraconstructs-website/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)[TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)[Writing constructs](/terraconstructs-website/workshops/aws/typescript/hit-counter/)
+[Workshops](/terraconstructs-playground/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)[TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)[Writing constructs](/terraconstructs-playground/workshops/aws/typescript/hit-counter/)
 
 # Use the hit counter
 
@@ -134,6 +134,6 @@ HTTP/2 502 Bad Gateway
 
 Let's see how to find out what happened and fix it.
 
-[PreviousDefine resources](/terraconstructs-website/workshops/aws/typescript/hit-counter/resources/)[NextCloudWatch Logs](/terraconstructs-website/workshops/aws/typescript/hit-counter/logs/)
+[PreviousDefine resources](/terraconstructs-playground/workshops/aws/typescript/hit-counter/resources/)[NextCloudWatch Logs](/terraconstructs-playground/workshops/aws/typescript/hit-counter/logs/)
 
 [Edit this page](https://github.com/terraconstructs/website/edit/main/content/workshops/en/aws/20-typescript/40-hit-counter/400-use.mdx)

@@ -2,39 +2,39 @@ Source: https://terraconstructs.dev/workshops/aws/typescript/advanced-topics/con
 
 TerraConstructs - AWS Intro Workshop
 
-[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)
+[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)
 
-- [Prerequisites](/terraconstructs-website/workshops/aws/prerequisites/)
+- [Prerequisites](/terraconstructs-playground/workshops/aws/prerequisites/)
 
-- [TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)
+- [TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)
 
-  - [New Project](/terraconstructs-website/workshops/aws/typescript/create-project/)
+  - [New Project](/terraconstructs-playground/workshops/aws/typescript/create-project/)
 
-  - [Hello, CDKTN!](/terraconstructs-website/workshops/aws/typescript/hello-cdk/)
+  - [Hello, CDKTN!](/terraconstructs-playground/workshops/aws/typescript/hello-cdk/)
 
-  - [Writing constructs](/terraconstructs-website/workshops/aws/typescript/hit-counter/)
+  - [Writing constructs](/terraconstructs-playground/workshops/aws/typescript/hit-counter/)
 
-  - [Using construct libraries](/terraconstructs-website/workshops/aws/typescript/table-viewer/)
+  - [Using construct libraries](/terraconstructs-playground/workshops/aws/typescript/table-viewer/)
 
-  - [Clean up](/terraconstructs-website/workshops/aws/typescript/cleanups/)
+  - [Clean up](/terraconstructs-playground/workshops/aws/typescript/cleanups/)
 
-  - [Advanced Topics](/terraconstructs-website/workshops/aws/typescript/advanced-topics/)
+  - [Advanced Topics](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/)
 
-    - [Testing Constructs](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/)
+    - [Testing Constructs](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/)
 
-      - [Assertion Tests](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/assertion-test/)
-      - [Validation Tests](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/validation-tests/)
-      - [Snapshot Tests](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/snapshot-tests/)
-      - [Terraform Matchers](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/terraform-matchers/)
-      - [Integration Tests](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/integration-tests/)
+      - [Assertion Tests](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/assertion-test/)
+      - [Validation Tests](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/validation-tests/)
+      - [Snapshot Tests](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/snapshot-tests/)
+      - [Terraform Matchers](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/terraform-matchers/)
+      - [Integration Tests](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/integration-tests/)
 
-    - [Publish your construct](/terraconstructs-website/workshops/aws/typescript/advanced-topics/publishing-constructs/)
+    - [Publish your construct](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/publishing-constructs/)
 
-    - [Debugging constructs](/terraconstructs-website/workshops/aws/typescript/advanced-topics/debugging/)
+    - [Debugging constructs](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/debugging/)
 
-- [Congrats!](/terraconstructs-website/workshops/aws/conclusion/)
+- [Congrats!](/terraconstructs-playground/workshops/aws/conclusion/)
 
-[Workshops](/terraconstructs-website/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)[TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)[Advanced Topics](/terraconstructs-website/workshops/aws/typescript/advanced-topics/)[Testing Constructs](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/)
+[Workshops](/terraconstructs-playground/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)[TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)[Advanced Topics](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/)[Testing Constructs](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/)
 
 # Validation Tests
 
@@ -123,7 +123,7 @@ A few things to note:
 
 - The check runs before `super()`, so a rejected `HitCounter` is never added to the construct tree.
 - `Token.isUnresolved(rc)` skips the range check when the value is a token, for example a number that comes from a `TerraformVariable`. Its real value is only known when Terraform runs, and the placeholder number that stands for it during synthesis would fail the comparison for no reason.
-- The `table` property was added in [Exposing our hit counter table](/terraconstructs-website/workshops/aws/typescript/table-viewer/expose-table/) and the encryption on the previous page. Keep them if your file already has them.
+- The `table` property was added in [Exposing our hit counter table](/terraconstructs-playground/workshops/aws/typescript/table-viewer/expose-table/) and the encryption on the previous page. Keep them if your file already has them.
 
 ## Test the validation
 
@@ -276,6 +276,6 @@ So which one should you use?
 
 For `readCapacity`, the constructor check is the better choice. Put the `if (...) { throw ... }` block back in front of `super()`, remove the `addValidation` call, and delete the `readCapacity 21 fails validation` test. All six tests pass again.
 
-[PreviousAssertion Tests](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/assertion-test/)[NextSnapshot Tests](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/snapshot-tests/)
+[PreviousAssertion Tests](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/assertion-test/)[NextSnapshot Tests](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/snapshot-tests/)
 
 [Edit this page](https://github.com/terraconstructs/website/edit/main/content/workshops/en/aws/20-typescript/70-advanced-topics/100-construct-testing/1500-validation-tests.mdx)

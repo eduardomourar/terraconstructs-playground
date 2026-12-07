@@ -12,7 +12,7 @@ HCL, CloudFormation and Kubernetes YAML are configuration: documents you merge, 
 
 [cdktnBuilt on CDK Terrain, the community-led fork of the Terraform CDK. If you run a CDKTF platform today, cdktn is the maintained way forward — and TerraConstructs is the L2 library that runs on it.](https://cdktn.io)
 
-[Take the guided tour](/terraconstructs-website/#guided-tour)[terraconstructs/base](https://github.com/terraconstructs/base)[AWS workshop](/terraconstructs-website/workshops/aws/)
+[Take the guided tour](/terraconstructs-playground/#guided-tour)[terraconstructs/base](https://github.com/terraconstructs/base)[AWS workshop](/terraconstructs-playground/workshops/aws/)
 
 The actual distinction
 
@@ -547,11 +547,11 @@ TerraConstructs is Apache-2.0 with no commercial offering and no enterprise edit
 
 [Join cdk.dev](https://cdk.dev)
 
-### [Work through the AWS workshop](/terraconstructs-website/workshops/aws/)
+### [Work through the AWS workshop](/terraconstructs-playground/workshops/aws/)
 
-[A guided, hands-on build: Lambda, API Gateway, assets and IAM, deployed with Terraform or OpenTofu from a construct program.](/terraconstructs-website/workshops/aws/)
+[A guided, hands-on build: Lambda, API Gateway, assets and IAM, deployed with Terraform or OpenTofu from a construct program.](/terraconstructs-playground/workshops/aws/)
 
-[Open the workshop](/terraconstructs-website/workshops/aws/)
+[Open the workshop](/terraconstructs-playground/workshops/aws/)
 
 ### [Contribute a construct](https://github.com/terraconstructs/base)
 

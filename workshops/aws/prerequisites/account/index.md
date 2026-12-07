@@ -2,22 +2,22 @@ Source: https://terraconstructs.dev/workshops/aws/prerequisites/account/
 
 TerraConstructs - AWS Intro Workshop
 
-[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)
+[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)
 
-- [Prerequisites](/terraconstructs-website/workshops/aws/prerequisites/)
+- [Prerequisites](/terraconstructs-playground/workshops/aws/prerequisites/)
 
-  - [AWS CLI](/terraconstructs-website/workshops/aws/prerequisites/awscli/)
-  - [AWS Account and User](/terraconstructs-website/workshops/aws/prerequisites/account/)
-  - [Node.js](/terraconstructs-website/workshops/aws/prerequisites/nodejs/)
-  - [IDE for your programming language](/terraconstructs-website/workshops/aws/prerequisites/ide/)
-  - [CDKTN CLI Toolkit](/terraconstructs-website/workshops/aws/prerequisites/toolkit/)
-  - [Terraform CLI](/terraconstructs-website/workshops/aws/prerequisites/terraform/)
+  - [AWS CLI](/terraconstructs-playground/workshops/aws/prerequisites/awscli/)
+  - [AWS Account and User](/terraconstructs-playground/workshops/aws/prerequisites/account/)
+  - [Node.js](/terraconstructs-playground/workshops/aws/prerequisites/nodejs/)
+  - [IDE for your programming language](/terraconstructs-playground/workshops/aws/prerequisites/ide/)
+  - [CDKTN CLI Toolkit](/terraconstructs-playground/workshops/aws/prerequisites/toolkit/)
+  - [Terraform CLI](/terraconstructs-playground/workshops/aws/prerequisites/terraform/)
 
-- [TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)
+- [TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)
 
-- [Congrats!](/terraconstructs-website/workshops/aws/conclusion/)
+- [Congrats!](/terraconstructs-playground/workshops/aws/conclusion/)
 
-[Workshops](/terraconstructs-website/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)[Prerequisites](/terraconstructs-website/workshops/aws/prerequisites/)
+[Workshops](/terraconstructs-playground/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)[Prerequisites](/terraconstructs-playground/workshops/aws/prerequisites/)
 
 # AWS Account and User
 
@@ -29,7 +29,7 @@ On this page
 
 ## AWS Account for Experimentation
 
-To deploy our app, you'll need access to an AWS account. If you already have an account and your system is configured with credentials of an administrator user, you can [move to the next step](/terraconstructs-website/workshops/aws/prerequisites/nodejs/).
+To deploy our app, you'll need access to an AWS account. If you already have an account and your system is configured with credentials of an administrator user, you can [move to the next step](/terraconstructs-playground/workshops/aws/prerequisites/nodejs/).
 
 If you are using an existing account, either personal or a company account, make sure you understand the implications and policy of provisioning resources into this account.
 
@@ -78,6 +78,6 @@ Default region name [None]: <choose region (e.g. "us-east-1", "eu-west-1")>
 Default output format [None]: <leave blank>
 ```
 
-[PreviousAWS CLI](/terraconstructs-website/workshops/aws/prerequisites/awscli/)[NextNode.js](/terraconstructs-website/workshops/aws/prerequisites/nodejs/)
+[PreviousAWS CLI](/terraconstructs-playground/workshops/aws/prerequisites/awscli/)[NextNode.js](/terraconstructs-playground/workshops/aws/prerequisites/nodejs/)
 
 [Edit this page](https://github.com/terraconstructs/website/edit/main/content/workshops/en/aws/15-prerequisites/200-account.mdx)

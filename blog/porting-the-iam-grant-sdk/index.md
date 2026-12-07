@@ -2,7 +2,7 @@ Source: https://terraconstructs.dev/blog/porting-the-iam-grant-sdk/
 
 > IGrantable, IPrincipal and IGrant are the most load-bearing interfaces in the AWS CDK. Here is what it took to reimplement them on top of ordinary Terraform IAM resources.
 
-[All posts](/terraconstructs-website/blog/)
+[All posts](/terraconstructs-playground/blog/)
 
 May 7, 20263 min readiam, internals
 
@@ -82,7 +82,7 @@ Three different kinds of grantee, one API. The third isn't even a resource in th
 
 The interesting cases are the ones where a grant has to touch both sides. Granting a Lambda function permission to be invoked by an API Gateway needs a resource-based policy on the function, scoped to the API's execution ARN. In a document model that's a `aws_lambda_permission` you write by hand with a `source_arn` you assemble from four interpolations.
 
-In the object model the API construct asks the function for it, and the function knows how to describe itself. The [guided tour](/terraconstructs-website/#guided-tour) shows the exact HCL this produces.
+In the object model the API construct asks the function for it, and the function knows how to describe itself. The [guided tour](/terraconstructs-playground/#guided-tour) shows the exact HCL this produces.
 
 ## Current limits
 

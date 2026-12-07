@@ -8,8 +8,8 @@ Workshops
 
 Hands-on workshops that take you from an empty directory to deployed infrastructure — using typed constructs on top of Terraform.
 
-- ## [AWS](/terraconstructs-website/workshops/aws/)
-  [Build and deploy a serverless application on AWS with TerraConstructs and CDKTN — Lambda, API Gateway and DynamoDB, plus your own reusable constructs.](/terraconstructs-website/workshops/aws/)
+- ## [AWS](/terraconstructs-playground/workshops/aws/)
+  [Build and deploy a serverless application on AWS with TerraConstructs and CDKTN — Lambda, API Gateway and DynamoDB, plus your own reusable constructs.](/terraconstructs-playground/workshops/aws/)
 
 - ## Azure
 

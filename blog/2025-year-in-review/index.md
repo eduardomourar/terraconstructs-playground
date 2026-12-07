@@ -2,7 +2,7 @@ Source: https://terraconstructs.dev/blog/2025-year-in-review/
 
 > As 2025 comes to an end, I pause to summarize the major TerraConstruct milestones of the year.
 
-[All posts](/terraconstructs-website/blog/)
+[All posts](/terraconstructs-playground/blog/)
 
 December 25, 20257 min readmilestones, workshops
 
@@ -68,7 +68,7 @@ Second iteration with clearer project overview, mission statement, and the inter
 
 Having managed AWS resources with raw Terraform since 2016 and explored popular tooling such as Terragrunt for several large-scale AWS deployments, I am excited to have the AWS CDK developer experience for myself and the product teams I work with, living cleanly side-by-side with all existing Terraform automation, linting, and collaboration setups.
 
-For [the second iteration](https://web.archive.org/web/20250917110535/https://terraconstructs.dev/), I incorporated feedback and focused on a much clearer project overview and mission statement. This iteration gave me my first taste of building more advanced UX with LLMs (mostly Codex CLI at the time). As someone who hasn't done modern frontend web development, being able to create the [live step-through](/terraconstructs-website/#demo) was very empowering!
+For [the second iteration](https://web.archive.org/web/20250917110535/https://terraconstructs.dev/), I incorporated feedback and focused on a much clearer project overview and mission statement. This iteration gave me my first taste of building more advanced UX with LLMs (mostly Codex CLI at the time). As someone who hasn't done modern frontend web development, being able to create the [live step-through](/terraconstructs-playground/#demo) was very empowering!
 
 The main purpose of the landing page is to provide a visual overview of what it feels like to define your infrastructure using this library of L2 Constructs, as well as to show how much Terraform configuration it handles for you!
 
@@ -146,9 +146,9 @@ Shorter sharing sessions at the CodeLeap office and for the Vietnam Open Infra -
 
 By July, I had leveraged [TerraTitan](https://github.com/terraconstructs/terratitan) and spent considerable time manually tuning unit tests and integration tests to ensure full coverage of AWS SNS, DynamoDB, code asset bundling, and more.
 
-This culminated in the release of the [TerraConstructs AWS CDK Workshop](/terraconstructs-website/workshops/aws/). This workshop is the full original [CDK Workshop](https://cdkworkshop.com), fully working on top of Terraform Provider AWS using CDKTF.
+This culminated in the release of the [TerraConstructs AWS CDK Workshop](/terraconstructs-playground/workshops/aws/). This workshop is the full original [CDK Workshop](https://cdkworkshop.com), fully working on top of Terraform Provider AWS using CDKTF.
 
-I delivered this workshop internally at [handshakes.ai](https://handshakes.ai) and will be expanding it further in 2026 as I take on a more prominent role maintaining and advocating for CDKTF since [HashiCorp/IBM sunset](/terraconstructs-website/blog/2025-12-12-cdktf-future/) the project.
+I delivered this workshop internally at [handshakes.ai](https://handshakes.ai) and will be expanding it further in 2026 as I take on a more prominent role maintaining and advocating for CDKTF since [HashiCorp/IBM sunset](/terraconstructs-playground/blog/2025-12-12-cdktf-future/) the project.
 
 ## Podcasts
 

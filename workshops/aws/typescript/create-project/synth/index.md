@@ -2,33 +2,33 @@ Source: https://terraconstructs.dev/workshops/aws/typescript/create-project/synt
 
 TerraConstructs - AWS Intro Workshop
 
-[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)
+[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)
 
-- [Prerequisites](/terraconstructs-website/workshops/aws/prerequisites/)
+- [Prerequisites](/terraconstructs-playground/workshops/aws/prerequisites/)
 
-- [TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)
+- [TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)
 
-  - [New Project](/terraconstructs-website/workshops/aws/typescript/create-project/)
+  - [New Project](/terraconstructs-playground/workshops/aws/typescript/create-project/)
 
-    - [CDKTN init](/terraconstructs-website/workshops/aws/typescript/create-project/cdktn-init/)
-    - [Project structure](/terraconstructs-website/workshops/aws/typescript/create-project/structure/)
-    - [TerraConstructs](/terraconstructs-website/workshops/aws/typescript/create-project/terraconstructs/)
-    - [CDKTN synth](/terraconstructs-website/workshops/aws/typescript/create-project/synth/)
-    - [CDKTN deploy](/terraconstructs-website/workshops/aws/typescript/create-project/deploy/)
+    - [CDKTN init](/terraconstructs-playground/workshops/aws/typescript/create-project/cdktn-init/)
+    - [Project structure](/terraconstructs-playground/workshops/aws/typescript/create-project/structure/)
+    - [TerraConstructs](/terraconstructs-playground/workshops/aws/typescript/create-project/terraconstructs/)
+    - [CDKTN synth](/terraconstructs-playground/workshops/aws/typescript/create-project/synth/)
+    - [CDKTN deploy](/terraconstructs-playground/workshops/aws/typescript/create-project/deploy/)
 
-  - [Hello, CDKTN!](/terraconstructs-website/workshops/aws/typescript/hello-cdk/)
+  - [Hello, CDKTN!](/terraconstructs-playground/workshops/aws/typescript/hello-cdk/)
 
-  - [Writing constructs](/terraconstructs-website/workshops/aws/typescript/hit-counter/)
+  - [Writing constructs](/terraconstructs-playground/workshops/aws/typescript/hit-counter/)
 
-  - [Using construct libraries](/terraconstructs-website/workshops/aws/typescript/table-viewer/)
+  - [Using construct libraries](/terraconstructs-playground/workshops/aws/typescript/table-viewer/)
 
-  - [Clean up](/terraconstructs-website/workshops/aws/typescript/cleanups/)
+  - [Clean up](/terraconstructs-playground/workshops/aws/typescript/cleanups/)
 
-  - [Advanced Topics](/terraconstructs-website/workshops/aws/typescript/advanced-topics/)
+  - [Advanced Topics](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/)
 
-- [Congrats!](/terraconstructs-website/workshops/aws/conclusion/)
+- [Congrats!](/terraconstructs-playground/workshops/aws/conclusion/)
 
-[Workshops](/terraconstructs-website/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)[TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)[New Project](/terraconstructs-website/workshops/aws/typescript/create-project/)
+[Workshops](/terraconstructs-playground/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)[TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)[New Project](/terraconstructs-playground/workshops/aws/typescript/create-project/)
 
 # CDKTN synth
 
@@ -229,6 +229,6 @@ As you can see, this template includes four resources:
 
 **metadata** is automatically added per resource by the toolkit to every stack to ease analysis. Terraform ignores the metadata.
 
-[PreviousTerraConstructs](/terraconstructs-website/workshops/aws/typescript/create-project/terraconstructs/)[NextCDKTN deploy](/terraconstructs-website/workshops/aws/typescript/create-project/deploy/)
+[PreviousTerraConstructs](/terraconstructs-playground/workshops/aws/typescript/create-project/terraconstructs/)[NextCDKTN deploy](/terraconstructs-playground/workshops/aws/typescript/create-project/deploy/)
 
 [Edit this page](https://github.com/terraconstructs/website/edit/main/content/workshops/en/aws/20-typescript/20-create-project/400-synth.mdx)

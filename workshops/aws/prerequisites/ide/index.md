@@ -2,22 +2,22 @@ Source: https://terraconstructs.dev/workshops/aws/prerequisites/ide/
 
 TerraConstructs - AWS Intro Workshop
 
-[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)
+[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)
 
-- [Prerequisites](/terraconstructs-website/workshops/aws/prerequisites/)
+- [Prerequisites](/terraconstructs-playground/workshops/aws/prerequisites/)
 
-  - [AWS CLI](/terraconstructs-website/workshops/aws/prerequisites/awscli/)
-  - [AWS Account and User](/terraconstructs-website/workshops/aws/prerequisites/account/)
-  - [Node.js](/terraconstructs-website/workshops/aws/prerequisites/nodejs/)
-  - [IDE for your programming language](/terraconstructs-website/workshops/aws/prerequisites/ide/)
-  - [CDKTN CLI Toolkit](/terraconstructs-website/workshops/aws/prerequisites/toolkit/)
-  - [Terraform CLI](/terraconstructs-website/workshops/aws/prerequisites/terraform/)
+  - [AWS CLI](/terraconstructs-playground/workshops/aws/prerequisites/awscli/)
+  - [AWS Account and User](/terraconstructs-playground/workshops/aws/prerequisites/account/)
+  - [Node.js](/terraconstructs-playground/workshops/aws/prerequisites/nodejs/)
+  - [IDE for your programming language](/terraconstructs-playground/workshops/aws/prerequisites/ide/)
+  - [CDKTN CLI Toolkit](/terraconstructs-playground/workshops/aws/prerequisites/toolkit/)
+  - [Terraform CLI](/terraconstructs-playground/workshops/aws/prerequisites/terraform/)
 
-- [TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)
+- [TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)
 
-- [Congrats!](/terraconstructs-website/workshops/aws/conclusion/)
+- [Congrats!](/terraconstructs-playground/workshops/aws/conclusion/)
 
-[Workshops](/terraconstructs-website/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)[Prerequisites](/terraconstructs-website/workshops/aws/prerequisites/)
+[Workshops](/terraconstructs-playground/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)[Prerequisites](/terraconstructs-playground/workshops/aws/prerequisites/)
 
 # IDE for your programming language
 
@@ -34,6 +34,6 @@ We highly recommend to use an IDE that supports code-completion and syntax highl
 - [PyCharm](https://www.jetbrains.com/pycharm/download/)
 - [Eclipse](https://www.eclipse.org/ide/)
 
-[PreviousNode.js](/terraconstructs-website/workshops/aws/prerequisites/nodejs/)[NextCDKTN CLI Toolkit](/terraconstructs-website/workshops/aws/prerequisites/toolkit/)
+[PreviousNode.js](/terraconstructs-playground/workshops/aws/prerequisites/nodejs/)[NextCDKTN CLI Toolkit](/terraconstructs-playground/workshops/aws/prerequisites/toolkit/)
 
 [Edit this page](https://github.com/terraconstructs/website/edit/main/content/workshops/en/aws/15-prerequisites/400-ide.mdx)

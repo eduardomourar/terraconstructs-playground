@@ -2,34 +2,34 @@ Source: https://terraconstructs.dev/workshops/aws/typescript/table-viewer/
 
 TerraConstructs - AWS Intro Workshop
 
-[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)
+[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)
 
-- [Prerequisites](/terraconstructs-website/workshops/aws/prerequisites/)
+- [Prerequisites](/terraconstructs-playground/workshops/aws/prerequisites/)
 
-- [TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)
+- [TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)
 
-  - [New Project](/terraconstructs-website/workshops/aws/typescript/create-project/)
+  - [New Project](/terraconstructs-playground/workshops/aws/typescript/create-project/)
 
-  - [Hello, CDKTN!](/terraconstructs-website/workshops/aws/typescript/hello-cdk/)
+  - [Hello, CDKTN!](/terraconstructs-playground/workshops/aws/typescript/hello-cdk/)
 
-  - [Writing constructs](/terraconstructs-website/workshops/aws/typescript/hit-counter/)
+  - [Writing constructs](/terraconstructs-playground/workshops/aws/typescript/hit-counter/)
 
-  - [Using construct libraries](/terraconstructs-website/workshops/aws/typescript/table-viewer/)
+  - [Using construct libraries](/terraconstructs-playground/workshops/aws/typescript/table-viewer/)
 
-    - [Learning about the Table Viewer construct](/terraconstructs-website/workshops/aws/typescript/table-viewer/discovery/)
-    - [Installing the library](/terraconstructs-website/workshops/aws/typescript/table-viewer/install/)
-    - [Add the table viewer to your app](/terraconstructs-website/workshops/aws/typescript/table-viewer/add/)
-    - [Exposing our hit counter table](/terraconstructs-website/workshops/aws/typescript/table-viewer/expose-table/)
-    - [Deploying our app](/terraconstructs-website/workshops/aws/typescript/table-viewer/deploy/)
-    - [Extra credit](/terraconstructs-website/workshops/aws/typescript/table-viewer/extra-credit/)
+    - [Learning about the Table Viewer construct](/terraconstructs-playground/workshops/aws/typescript/table-viewer/discovery/)
+    - [Installing the library](/terraconstructs-playground/workshops/aws/typescript/table-viewer/install/)
+    - [Add the table viewer to your app](/terraconstructs-playground/workshops/aws/typescript/table-viewer/add/)
+    - [Exposing our hit counter table](/terraconstructs-playground/workshops/aws/typescript/table-viewer/expose-table/)
+    - [Deploying our app](/terraconstructs-playground/workshops/aws/typescript/table-viewer/deploy/)
+    - [Extra credit](/terraconstructs-playground/workshops/aws/typescript/table-viewer/extra-credit/)
 
-  - [Clean up](/terraconstructs-website/workshops/aws/typescript/cleanups/)
+  - [Clean up](/terraconstructs-playground/workshops/aws/typescript/cleanups/)
 
-  - [Advanced Topics](/terraconstructs-website/workshops/aws/typescript/advanced-topics/)
+  - [Advanced Topics](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/)
 
-- [Congrats!](/terraconstructs-website/workshops/aws/conclusion/)
+- [Congrats!](/terraconstructs-playground/workshops/aws/conclusion/)
 
-[Workshops](/terraconstructs-website/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)[TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)
+[Workshops](/terraconstructs-playground/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)[TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)
 
 # Using construct libraries
 
@@ -37,6 +37,6 @@ In this chapter we will import a construct library called [cdk-dynamo-table-view
 
 ![](/workshops/aws/shared/table-viewer.png)
 
-[PreviousTest the hit counter](/terraconstructs-website/workshops/aws/typescript/hit-counter/test/)[NextLearning about the Table Viewer construct](/terraconstructs-website/workshops/aws/typescript/table-viewer/discovery/)
+[PreviousTest the hit counter](/terraconstructs-playground/workshops/aws/typescript/hit-counter/test/)[NextLearning about the Table Viewer construct](/terraconstructs-playground/workshops/aws/typescript/table-viewer/discovery/)
 
 [Edit this page](https://github.com/terraconstructs/website/edit/main/content/workshops/en/aws/20-typescript/50-table-viewer/index.mdx)

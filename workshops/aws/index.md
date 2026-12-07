@@ -2,13 +2,13 @@ Source: https://terraconstructs.dev/workshops/aws/
 
 TerraConstructs - AWS Intro Workshop
 
-[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)
+[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)
 
-- [Prerequisites](/terraconstructs-website/workshops/aws/prerequisites/)
-- [TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)
-- [Congrats!](/terraconstructs-website/workshops/aws/conclusion/)
+- [Prerequisites](/terraconstructs-playground/workshops/aws/prerequisites/)
+- [TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)
+- [Congrats!](/terraconstructs-playground/workshops/aws/conclusion/)
 
-[Workshops](/terraconstructs-website/workshops/)
+[Workshops](/terraconstructs-playground/workshops/)
 
 # TerraConstructs - AWS Intro Workshop
 
@@ -50,6 +50,6 @@ Every construct in the library is documented on [Construct Hub](https://construc
 - [AWS CDK User Guide](https://docs.aws.amazon.com/CDK/latest/userguide) (TerraConstructs is heavily based on AWS CDK.)
 - [AWS CDK Reference](https://docs.aws.amazon.com/cdk/api/latest/docs/aws-construct-library.html)
 
-[NextPrerequisites](/terraconstructs-website/workshops/aws/prerequisites/)
+[NextPrerequisites](/terraconstructs-playground/workshops/aws/prerequisites/)
 
 [Edit this page](https://github.com/terraconstructs/website/edit/main/content/workshops/en/aws/index.mdx)

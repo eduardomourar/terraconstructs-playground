@@ -2,31 +2,31 @@ Source: https://terraconstructs.dev/workshops/aws/typescript/advanced-topics/deb
 
 TerraConstructs - AWS Intro Workshop
 
-[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)
+[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)
 
-- [Prerequisites](/terraconstructs-website/workshops/aws/prerequisites/)
+- [Prerequisites](/terraconstructs-playground/workshops/aws/prerequisites/)
 
-- [TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)
+- [TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)
 
-  - [New Project](/terraconstructs-website/workshops/aws/typescript/create-project/)
+  - [New Project](/terraconstructs-playground/workshops/aws/typescript/create-project/)
 
-  - [Hello, CDKTN!](/terraconstructs-website/workshops/aws/typescript/hello-cdk/)
+  - [Hello, CDKTN!](/terraconstructs-playground/workshops/aws/typescript/hello-cdk/)
 
-  - [Writing constructs](/terraconstructs-website/workshops/aws/typescript/hit-counter/)
+  - [Writing constructs](/terraconstructs-playground/workshops/aws/typescript/hit-counter/)
 
-  - [Using construct libraries](/terraconstructs-website/workshops/aws/typescript/table-viewer/)
+  - [Using construct libraries](/terraconstructs-playground/workshops/aws/typescript/table-viewer/)
 
-  - [Clean up](/terraconstructs-website/workshops/aws/typescript/cleanups/)
+  - [Clean up](/terraconstructs-playground/workshops/aws/typescript/cleanups/)
 
-  - [Advanced Topics](/terraconstructs-website/workshops/aws/typescript/advanced-topics/)
+  - [Advanced Topics](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/)
 
-    - [Testing Constructs](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/)
-    - [Publish your construct](/terraconstructs-website/workshops/aws/typescript/advanced-topics/publishing-constructs/)
-    - [Debugging constructs](/terraconstructs-website/workshops/aws/typescript/advanced-topics/debugging/)
+    - [Testing Constructs](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/)
+    - [Publish your construct](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/publishing-constructs/)
+    - [Debugging constructs](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/debugging/)
 
-- [Congrats!](/terraconstructs-website/workshops/aws/conclusion/)
+- [Congrats!](/terraconstructs-playground/workshops/aws/conclusion/)
 
-[Workshops](/terraconstructs-website/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)[TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)[Advanced Topics](/terraconstructs-website/workshops/aws/typescript/advanced-topics/)
+[Workshops](/terraconstructs-playground/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)[TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)[Advanced Topics](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/)
 
 # Debugging constructs
 
@@ -47,7 +47,7 @@ So you can debug it like any other Node.js program: pause on a line, but only fo
 
 In this chapter you write an Aspect that does not do what you expect, find out why with the debugger in your IDE, and then let a coding agent do the same from the command line.
 
-This chapter assumes you finished [Writing constructs](/terraconstructs-website/workshops/aws/typescript/hit-counter/). It runs `cdktn synth` only; nothing is deployed.
+This chapter assumes you finished [Writing constructs](/terraconstructs-playground/workshops/aws/typescript/hit-counter/). It runs `cdktn synth` only; nothing is deployed.
 
 ## An aspect that checks tags
 
@@ -414,6 +414,6 @@ To debug it, set a conditional breakpoint on line 17 of `lib/require-tags.ts` (`
 
 A logpoint in a test prints through Jest's console, so its lines show up in the terminal tab with a `console.log` header and a short stack under each.
 
-[PreviousRelease a new version](/terraconstructs-website/workshops/aws/typescript/advanced-topics/publishing-constructs/new-version/)[NextCongrats!](/terraconstructs-website/workshops/aws/conclusion/)
+[PreviousRelease a new version](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/publishing-constructs/new-version/)[NextCongrats!](/terraconstructs-playground/workshops/aws/conclusion/)
 
 [Edit this page](https://github.com/terraconstructs/website/edit/main/content/workshops/en/aws/20-typescript/70-advanced-topics/300-debugging/index.mdx)

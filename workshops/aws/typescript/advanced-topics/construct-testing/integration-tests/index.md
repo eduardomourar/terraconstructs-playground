@@ -2,39 +2,39 @@ Source: https://terraconstructs.dev/workshops/aws/typescript/advanced-topics/con
 
 TerraConstructs - AWS Intro Workshop
 
-[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)
+[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)
 
-- [Prerequisites](/terraconstructs-website/workshops/aws/prerequisites/)
+- [Prerequisites](/terraconstructs-playground/workshops/aws/prerequisites/)
 
-- [TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)
+- [TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)
 
-  - [New Project](/terraconstructs-website/workshops/aws/typescript/create-project/)
+  - [New Project](/terraconstructs-playground/workshops/aws/typescript/create-project/)
 
-  - [Hello, CDKTN!](/terraconstructs-website/workshops/aws/typescript/hello-cdk/)
+  - [Hello, CDKTN!](/terraconstructs-playground/workshops/aws/typescript/hello-cdk/)
 
-  - [Writing constructs](/terraconstructs-website/workshops/aws/typescript/hit-counter/)
+  - [Writing constructs](/terraconstructs-playground/workshops/aws/typescript/hit-counter/)
 
-  - [Using construct libraries](/terraconstructs-website/workshops/aws/typescript/table-viewer/)
+  - [Using construct libraries](/terraconstructs-playground/workshops/aws/typescript/table-viewer/)
 
-  - [Clean up](/terraconstructs-website/workshops/aws/typescript/cleanups/)
+  - [Clean up](/terraconstructs-playground/workshops/aws/typescript/cleanups/)
 
-  - [Advanced Topics](/terraconstructs-website/workshops/aws/typescript/advanced-topics/)
+  - [Advanced Topics](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/)
 
-    - [Testing Constructs](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/)
+    - [Testing Constructs](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/)
 
-      - [Assertion Tests](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/assertion-test/)
-      - [Validation Tests](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/validation-tests/)
-      - [Snapshot Tests](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/snapshot-tests/)
-      - [Terraform Matchers](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/terraform-matchers/)
-      - [Integration Tests](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/integration-tests/)
+      - [Assertion Tests](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/assertion-test/)
+      - [Validation Tests](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/validation-tests/)
+      - [Snapshot Tests](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/snapshot-tests/)
+      - [Terraform Matchers](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/terraform-matchers/)
+      - [Integration Tests](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/integration-tests/)
 
-    - [Publish your construct](/terraconstructs-website/workshops/aws/typescript/advanced-topics/publishing-constructs/)
+    - [Publish your construct](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/publishing-constructs/)
 
-    - [Debugging constructs](/terraconstructs-website/workshops/aws/typescript/advanced-topics/debugging/)
+    - [Debugging constructs](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/debugging/)
 
-- [Congrats!](/terraconstructs-website/workshops/aws/conclusion/)
+- [Congrats!](/terraconstructs-playground/workshops/aws/conclusion/)
 
-[Workshops](/terraconstructs-website/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)[TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)[Advanced Topics](/terraconstructs-website/workshops/aws/typescript/advanced-topics/)[Testing Constructs](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/)
+[Workshops](/terraconstructs-playground/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)[TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)[Advanced Topics](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/)[Testing Constructs](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/)
 
 # Integration Tests
 
@@ -191,7 +191,7 @@ test("every request is counted in DynamoDB", async () => {
 Some details:
 
 - `throwawayEmulator()` runs when Jest loads the file, before any test, so a run without `with-emulator` stops before anything is synthesized or deployed.
-- `counter.table` is the property you added in [Exposing our hit counter table](/terraconstructs-website/workshops/aws/typescript/table-viewer/expose-table/).
+- `counter.table` is the property you added in [Exposing our hit counter table](/terraconstructs-playground/workshops/aws/typescript/table-viewer/expose-table/).
 - The emulator serves API Gateway under its own path: `<endpoint>/_aws/execute-api/<rest-api-id>/<stage>/...`. The test builds that URL from the `rest_api_id` output.
 - The hit count is read back with the `aws` helper. `with-emulator` has pointed the AWS CLI at the throwaway emulator, so the helper does not need to know about endpoints.
 - `beforeAll` and `afterAll` get five minutes each: a deploy is slow compared to a unit test.
@@ -253,7 +253,7 @@ In a normal terminal, the AWS CLI still points at the box's own emulator. List i
 $ aws dynamodb list-tables
 ```
 
-You see the table of your workshop deployment (its name starts with `cdkworkshopHelloHitCounterHits`), and nothing from `hitcounter-integ`: that table only ever existed in the throwaway emulator. If you already ran `cdktn destroy` in [Clean up](/terraconstructs-website/workshops/aws/typescript/cleanups/), the list is empty.
+You see the table of your workshop deployment (its name starts with `cdkworkshopHelloHitCounterHits`), and nothing from `hitcounter-integ`: that table only ever existed in the throwaway emulator. If you already ran `cdktn destroy` in [Clean up](/terraconstructs-playground/workshops/aws/typescript/cleanups/), the list is empty.
 
 ## Further reading: `terraform test` in CDKTN
 
@@ -267,6 +267,6 @@ Terraform (1.6 and later) and OpenTofu have a built-in test framework, `terrafor
 
 The RFC also explains why plain mocks are not enough for AWS. A mocked `aws` provider returns placeholder values, and stacks like ours need well-formed ARNs, account IDs and policy JSON, so it proposes ready-made AWS mock presets. Until something like that ships, Jest plus a real (or emulated) deployment, as on this page, is the way to test behaviour.
 
-[PreviousTerraform Matchers](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/terraform-matchers/)[NextPublish your construct](/terraconstructs-website/workshops/aws/typescript/advanced-topics/publishing-constructs/)
+[PreviousTerraform Matchers](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/terraform-matchers/)[NextPublish your construct](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/publishing-constructs/)
 
 [Edit this page](https://github.com/terraconstructs/website/edit/main/content/workshops/en/aws/20-typescript/70-advanced-topics/100-construct-testing/2000-integration-tests.mdx)

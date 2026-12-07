@@ -2,39 +2,39 @@ Source: https://terraconstructs.dev/workshops/aws/typescript/advanced-topics/con
 
 TerraConstructs - AWS Intro Workshop
 
-[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)
+[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)
 
-- [Prerequisites](/terraconstructs-website/workshops/aws/prerequisites/)
+- [Prerequisites](/terraconstructs-playground/workshops/aws/prerequisites/)
 
-- [TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)
+- [TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)
 
-  - [New Project](/terraconstructs-website/workshops/aws/typescript/create-project/)
+  - [New Project](/terraconstructs-playground/workshops/aws/typescript/create-project/)
 
-  - [Hello, CDKTN!](/terraconstructs-website/workshops/aws/typescript/hello-cdk/)
+  - [Hello, CDKTN!](/terraconstructs-playground/workshops/aws/typescript/hello-cdk/)
 
-  - [Writing constructs](/terraconstructs-website/workshops/aws/typescript/hit-counter/)
+  - [Writing constructs](/terraconstructs-playground/workshops/aws/typescript/hit-counter/)
 
-  - [Using construct libraries](/terraconstructs-website/workshops/aws/typescript/table-viewer/)
+  - [Using construct libraries](/terraconstructs-playground/workshops/aws/typescript/table-viewer/)
 
-  - [Clean up](/terraconstructs-website/workshops/aws/typescript/cleanups/)
+  - [Clean up](/terraconstructs-playground/workshops/aws/typescript/cleanups/)
 
-  - [Advanced Topics](/terraconstructs-website/workshops/aws/typescript/advanced-topics/)
+  - [Advanced Topics](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/)
 
-    - [Testing Constructs](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/)
+    - [Testing Constructs](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/)
 
-      - [Assertion Tests](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/assertion-test/)
-      - [Validation Tests](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/validation-tests/)
-      - [Snapshot Tests](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/snapshot-tests/)
-      - [Terraform Matchers](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/terraform-matchers/)
-      - [Integration Tests](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/integration-tests/)
+      - [Assertion Tests](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/assertion-test/)
+      - [Validation Tests](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/validation-tests/)
+      - [Snapshot Tests](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/snapshot-tests/)
+      - [Terraform Matchers](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/terraform-matchers/)
+      - [Integration Tests](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/integration-tests/)
 
-    - [Publish your construct](/terraconstructs-website/workshops/aws/typescript/advanced-topics/publishing-constructs/)
+    - [Publish your construct](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/publishing-constructs/)
 
-    - [Debugging constructs](/terraconstructs-website/workshops/aws/typescript/advanced-topics/debugging/)
+    - [Debugging constructs](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/debugging/)
 
-- [Congrats!](/terraconstructs-website/workshops/aws/conclusion/)
+- [Congrats!](/terraconstructs-playground/workshops/aws/conclusion/)
 
-[Workshops](/terraconstructs-website/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)[TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)[Advanced Topics](/terraconstructs-website/workshops/aws/typescript/advanced-topics/)[Testing Constructs](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/)
+[Workshops](/terraconstructs-playground/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)[TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)[Advanced Topics](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/)[Testing Constructs](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/)
 
 # Terraform Matchers
 
@@ -119,6 +119,6 @@ Many stacks, many test files
 
 Each matcher call runs its own `terraform init`. If you use these matchers across many test files, which Jest runs in parallel workers, `cdktn/lib/testing/matchers` also exports `warmUpProviderLockFileCache`. It resolves the providers once, up front, and is meant to be called from a Jest `globalSetup`. We have not tried it in this workshop.
 
-[PreviousSnapshot Tests](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/snapshot-tests/)[NextIntegration Tests](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/integration-tests/)
+[PreviousSnapshot Tests](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/snapshot-tests/)[NextIntegration Tests](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/integration-tests/)
 
 [Edit this page](https://github.com/terraconstructs/website/edit/main/content/workshops/en/aws/20-typescript/70-advanced-topics/100-construct-testing/1800-terraform-matchers.mdx)

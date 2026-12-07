@@ -2,7 +2,7 @@ Source: https://terraconstructs.dev/blog/retiring-the-rag-pipeline/
 
 > TerraTitan converted AWS CDK constructs with a vector database, two blocking human gates and a one-shot generator. Its replacement is four JavaScript files. This article breaks down how we got there.
 
-[All posts](/terraconstructs-website/blog/)
+[All posts](/terraconstructs-playground/blog/)
 
 August 5, 202618 min readworkflows, internals
 

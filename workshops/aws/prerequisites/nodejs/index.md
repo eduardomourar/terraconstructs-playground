@@ -2,22 +2,22 @@ Source: https://terraconstructs.dev/workshops/aws/prerequisites/nodejs/
 
 TerraConstructs - AWS Intro Workshop
 
-[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)
+[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)
 
-- [Prerequisites](/terraconstructs-website/workshops/aws/prerequisites/)
+- [Prerequisites](/terraconstructs-playground/workshops/aws/prerequisites/)
 
-  - [AWS CLI](/terraconstructs-website/workshops/aws/prerequisites/awscli/)
-  - [AWS Account and User](/terraconstructs-website/workshops/aws/prerequisites/account/)
-  - [Node.js](/terraconstructs-website/workshops/aws/prerequisites/nodejs/)
-  - [IDE for your programming language](/terraconstructs-website/workshops/aws/prerequisites/ide/)
-  - [CDKTN CLI Toolkit](/terraconstructs-website/workshops/aws/prerequisites/toolkit/)
-  - [Terraform CLI](/terraconstructs-website/workshops/aws/prerequisites/terraform/)
+  - [AWS CLI](/terraconstructs-playground/workshops/aws/prerequisites/awscli/)
+  - [AWS Account and User](/terraconstructs-playground/workshops/aws/prerequisites/account/)
+  - [Node.js](/terraconstructs-playground/workshops/aws/prerequisites/nodejs/)
+  - [IDE for your programming language](/terraconstructs-playground/workshops/aws/prerequisites/ide/)
+  - [CDKTN CLI Toolkit](/terraconstructs-playground/workshops/aws/prerequisites/toolkit/)
+  - [Terraform CLI](/terraconstructs-playground/workshops/aws/prerequisites/terraform/)
 
-- [TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)
+- [TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)
 
-- [Congrats!](/terraconstructs-website/workshops/aws/conclusion/)
+- [Congrats!](/terraconstructs-playground/workshops/aws/conclusion/)
 
-[Workshops](/terraconstructs-website/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)[Prerequisites](/terraconstructs-website/workshops/aws/prerequisites/)
+[Workshops](/terraconstructs-playground/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)[Prerequisites](/terraconstructs-playground/workshops/aws/prerequisites/)
 
 # Node.js
 
@@ -74,6 +74,6 @@ This workshop uses [pnpm](https://pnpm.io) to manage the project's packages. `cd
 - [Node.js downloads](https://nodejs.org/en/download)
 - [pnpm installation guide](https://pnpm.io/installation)
 
-[PreviousAWS Account and User](/terraconstructs-website/workshops/aws/prerequisites/account/)[NextIDE for your programming language](/terraconstructs-website/workshops/aws/prerequisites/ide/)
+[PreviousAWS Account and User](/terraconstructs-playground/workshops/aws/prerequisites/account/)[NextIDE for your programming language](/terraconstructs-playground/workshops/aws/prerequisites/ide/)
 
 [Edit this page](https://github.com/terraconstructs/website/edit/main/content/workshops/en/aws/15-prerequisites/300-nodejs.mdx)

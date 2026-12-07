@@ -2,7 +2,7 @@ Source: https://terraconstructs.dev/blog/seven-years-of-the-aws-cdk/
 
 > Written on the seventh anniversary of the AWS CDK announcement: why TerraConstructs reimagines that same high level interface on top of Terraform, and who it is for.
 
-[All posts](/terraconstructs-website/blog/)
+[All posts](/terraconstructs-playground/blog/)
 
 July 17, 20251 min readworkshops, design
 
@@ -22,7 +22,7 @@ By bringing this design into another industry-shifting framework like Terraform,
 
 Above all, I hope, the original team sees this as the sincerest form of flattery!
 
-*This was first published as the foreword to the [TerraConstructs AWS intro workshop](/terraconstructs-website/workshops/aws/).*
+*This was first published as the foreword to the [TerraConstructs AWS intro workshop](/terraconstructs-playground/workshops/aws/).*
 
 ## Questions, or want to help?
 

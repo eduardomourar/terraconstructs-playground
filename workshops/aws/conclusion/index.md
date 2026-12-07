@@ -2,13 +2,13 @@ Source: https://terraconstructs.dev/workshops/aws/conclusion/
 
 TerraConstructs - AWS Intro Workshop
 
-[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)
+[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)
 
-- [Prerequisites](/terraconstructs-website/workshops/aws/prerequisites/)
-- [TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)
-- [Congrats!](/terraconstructs-website/workshops/aws/conclusion/)
+- [Prerequisites](/terraconstructs-playground/workshops/aws/prerequisites/)
+- [TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)
+- [Congrats!](/terraconstructs-playground/workshops/aws/conclusion/)
 
-[Workshops](/terraconstructs-website/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)
+[Workshops](/terraconstructs-playground/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)
 
 # Congrats!
 
@@ -47,6 +47,6 @@ Here are a few things you can do from here:
 
 ***Thank you!***
 
-[PreviousDebugging constructs](/terraconstructs-website/workshops/aws/typescript/advanced-topics/debugging/)
+[PreviousDebugging constructs](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/debugging/)
 
 [Edit this page](https://github.com/terraconstructs/website/edit/main/content/workshops/en/aws/80-conclusion/index.mdx)

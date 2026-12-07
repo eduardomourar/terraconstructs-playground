@@ -2,38 +2,38 @@ Source: https://terraconstructs.dev/workshops/aws/typescript/advanced-topics/pub
 
 TerraConstructs - AWS Intro Workshop
 
-[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)
+[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)
 
-- [Prerequisites](/terraconstructs-website/workshops/aws/prerequisites/)
+- [Prerequisites](/terraconstructs-playground/workshops/aws/prerequisites/)
 
-- [TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)
+- [TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)
 
-  - [New Project](/terraconstructs-website/workshops/aws/typescript/create-project/)
+  - [New Project](/terraconstructs-playground/workshops/aws/typescript/create-project/)
 
-  - [Hello, CDKTN!](/terraconstructs-website/workshops/aws/typescript/hello-cdk/)
+  - [Hello, CDKTN!](/terraconstructs-playground/workshops/aws/typescript/hello-cdk/)
 
-  - [Writing constructs](/terraconstructs-website/workshops/aws/typescript/hit-counter/)
+  - [Writing constructs](/terraconstructs-playground/workshops/aws/typescript/hit-counter/)
 
-  - [Using construct libraries](/terraconstructs-website/workshops/aws/typescript/table-viewer/)
+  - [Using construct libraries](/terraconstructs-playground/workshops/aws/typescript/table-viewer/)
 
-  - [Clean up](/terraconstructs-website/workshops/aws/typescript/cleanups/)
+  - [Clean up](/terraconstructs-playground/workshops/aws/typescript/cleanups/)
 
-  - [Advanced Topics](/terraconstructs-website/workshops/aws/typescript/advanced-topics/)
+  - [Advanced Topics](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/)
 
-    - [Testing Constructs](/terraconstructs-website/workshops/aws/typescript/advanced-topics/construct-testing/)
+    - [Testing Constructs](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/construct-testing/)
 
-    - [Publish your construct](/terraconstructs-website/workshops/aws/typescript/advanced-topics/publishing-constructs/)
+    - [Publish your construct](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/publishing-constructs/)
 
-      - [Create the package](/terraconstructs-website/workshops/aws/typescript/advanced-topics/publishing-constructs/create-package/)
-      - [Build and pack](/terraconstructs-website/workshops/aws/typescript/advanced-topics/publishing-constructs/build-and-pack/)
-      - [Use the package](/terraconstructs-website/workshops/aws/typescript/advanced-topics/publishing-constructs/use-package/)
-      - [Release a new version](/terraconstructs-website/workshops/aws/typescript/advanced-topics/publishing-constructs/new-version/)
+      - [Create the package](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/publishing-constructs/create-package/)
+      - [Build and pack](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/publishing-constructs/build-and-pack/)
+      - [Use the package](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/publishing-constructs/use-package/)
+      - [Release a new version](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/publishing-constructs/new-version/)
 
-    - [Debugging constructs](/terraconstructs-website/workshops/aws/typescript/advanced-topics/debugging/)
+    - [Debugging constructs](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/debugging/)
 
-- [Congrats!](/terraconstructs-website/workshops/aws/conclusion/)
+- [Congrats!](/terraconstructs-playground/workshops/aws/conclusion/)
 
-[Workshops](/terraconstructs-website/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)[TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)[Advanced Topics](/terraconstructs-website/workshops/aws/typescript/advanced-topics/)[Publish your construct](/terraconstructs-website/workshops/aws/typescript/advanced-topics/publishing-constructs/)
+[Workshops](/terraconstructs-playground/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)[TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)[Advanced Topics](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/)[Publish your construct](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/publishing-constructs/)
 
 # Build and pack
 
@@ -98,6 +98,6 @@ Check two things before you hand a package to anyone:
 - **Everything the construct needs at run time is there.** Here that is `lambda/hitcounter.js`: without it, `Code.fromAsset` fails in the app with a missing-path error. This is what the `files` list in `package.json` is for.
 - **Nothing else is.** No `src/`, no `node_modules/`, no `.tgz` files from earlier runs, and nothing private, such as a `.env` file.
 
-[PreviousCreate the package](/terraconstructs-website/workshops/aws/typescript/advanced-topics/publishing-constructs/create-package/)[NextUse the package](/terraconstructs-website/workshops/aws/typescript/advanced-topics/publishing-constructs/use-package/)
+[PreviousCreate the package](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/publishing-constructs/create-package/)[NextUse the package](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/publishing-constructs/use-package/)
 
 [Edit this page](https://github.com/terraconstructs/website/edit/main/content/workshops/en/aws/20-typescript/70-advanced-topics/200-publishing-constructs/200-build-and-pack.mdx)

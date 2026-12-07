@@ -2,32 +2,32 @@ Source: https://terraconstructs.dev/workshops/aws/typescript/hello-cdk/lambda/
 
 TerraConstructs - AWS Intro Workshop
 
-[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)
+[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)
 
-- [Prerequisites](/terraconstructs-website/workshops/aws/prerequisites/)
+- [Prerequisites](/terraconstructs-playground/workshops/aws/prerequisites/)
 
-- [TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)
+- [TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)
 
-  - [New Project](/terraconstructs-website/workshops/aws/typescript/create-project/)
+  - [New Project](/terraconstructs-playground/workshops/aws/typescript/create-project/)
 
-  - [Hello, CDKTN!](/terraconstructs-website/workshops/aws/typescript/hello-cdk/)
+  - [Hello, CDKTN!](/terraconstructs-playground/workshops/aws/typescript/hello-cdk/)
 
-    - [Cleanup sample](/terraconstructs-website/workshops/aws/typescript/hello-cdk/cleanup/)
-    - [Hello Lambda](/terraconstructs-website/workshops/aws/typescript/hello-cdk/lambda/)
-    - [Optional - Watch](/terraconstructs-website/workshops/aws/typescript/hello-cdk/cdk-watch/)
-    - [API Gateway](/terraconstructs-website/workshops/aws/typescript/hello-cdk/apigw/)
+    - [Cleanup sample](/terraconstructs-playground/workshops/aws/typescript/hello-cdk/cleanup/)
+    - [Hello Lambda](/terraconstructs-playground/workshops/aws/typescript/hello-cdk/lambda/)
+    - [Optional - Watch](/terraconstructs-playground/workshops/aws/typescript/hello-cdk/cdk-watch/)
+    - [API Gateway](/terraconstructs-playground/workshops/aws/typescript/hello-cdk/apigw/)
 
-  - [Writing constructs](/terraconstructs-website/workshops/aws/typescript/hit-counter/)
+  - [Writing constructs](/terraconstructs-playground/workshops/aws/typescript/hit-counter/)
 
-  - [Using construct libraries](/terraconstructs-website/workshops/aws/typescript/table-viewer/)
+  - [Using construct libraries](/terraconstructs-playground/workshops/aws/typescript/table-viewer/)
 
-  - [Clean up](/terraconstructs-website/workshops/aws/typescript/cleanups/)
+  - [Clean up](/terraconstructs-playground/workshops/aws/typescript/cleanups/)
 
-  - [Advanced Topics](/terraconstructs-website/workshops/aws/typescript/advanced-topics/)
+  - [Advanced Topics](/terraconstructs-playground/workshops/aws/typescript/advanced-topics/)
 
-- [Congrats!](/terraconstructs-website/workshops/aws/conclusion/)
+- [Congrats!](/terraconstructs-playground/workshops/aws/conclusion/)
 
-[Workshops](/terraconstructs-website/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)[TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)[Hello, CDKTN!](/terraconstructs-website/workshops/aws/typescript/hello-cdk/)
+[Workshops](/terraconstructs-playground/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)[TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)[Hello, CDKTN!](/terraconstructs-playground/workshops/aws/typescript/hello-cdk/)
 
 # Hello Lambda
 
@@ -248,6 +248,6 @@ aws lambda invoke --function-name <function-name> --cli-binary-format raw-in-bas
 
 ## 👏
 
-[PreviousCleanup sample](/terraconstructs-website/workshops/aws/typescript/hello-cdk/cleanup/)[NextOptional - Watch](/terraconstructs-website/workshops/aws/typescript/hello-cdk/cdk-watch/)
+[PreviousCleanup sample](/terraconstructs-playground/workshops/aws/typescript/hello-cdk/cleanup/)[NextOptional - Watch](/terraconstructs-playground/workshops/aws/typescript/hello-cdk/cdk-watch/)
 
 [Edit this page](https://github.com/terraconstructs/website/edit/main/content/workshops/en/aws/20-typescript/30-hello-cdk/200-lambda.mdx)

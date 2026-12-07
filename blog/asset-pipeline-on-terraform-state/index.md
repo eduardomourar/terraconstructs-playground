@@ -2,7 +2,7 @@ Source: https://terraconstructs.dev/blog/asset-pipeline-on-terraform-state/
 
 > The AWS CDK asset pipeline depends on a bootstrapped account and a staging bucket. TerraConstructs rebuilds bundling, hashing and publishing on top of ordinary Terraform resources and state.
 
-[All posts](/terraconstructs-website/blog/)
+[All posts](/terraconstructs-playground/blog/)
 
 March 24, 20263 min readassets, internals
 
@@ -97,7 +97,7 @@ The per-stack bucket is the main thing to be aware of. It makes teardown clean a
 
 Step through the real output
 
-The [guided tour](/terraconstructs-website/#guided-tour) highlights exactly which HCL lines the asset pipeline generates from a single `Code.fromAsset()` call, alongside the IAM the framework derives for it.
+The [guided tour](/terraconstructs-playground/#guided-tour) highlights exactly which HCL lines the asset pipeline generates from a single `Code.fromAsset()` call, alongside the IAM the framework derives for it.
 
 ## What's next
 

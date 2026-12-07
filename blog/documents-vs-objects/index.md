@@ -2,7 +2,7 @@ Source: https://terraconstructs.dev/blog/documents-vs-objects/
 
 > Declarative versus imperative is the wrong axis. HCL and a CDK program both describe desired end state — the difference is whether infrastructure is data to be merged or a typed object with behaviour.
 
-[All posts](/terraconstructs-website/blog/)
+[All posts](/terraconstructs-playground/blog/)
 
 June 18, 20264 min readdesign
 
@@ -114,7 +114,7 @@ In a document model, that permission set is a separate artifact you maintain by 
 
 See it synthesized
 
-The [guided tour](/terraconstructs-website/#guided-tour) steps through a real 26-line program and the 230 lines of HCL it produces — including every IAM policy document nobody wrote.
+The [guided tour](/terraconstructs-playground/#guided-tour) steps through a real 26-line program and the 230 lines of HCL it produces — including every IAM policy document nobody wrote.
 
 ## What this is not
 

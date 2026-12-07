@@ -2,22 +2,22 @@ Source: https://terraconstructs.dev/workshops/aws/prerequisites/
 
 TerraConstructs - AWS Intro Workshop
 
-[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)
+[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)
 
-- [Prerequisites](/terraconstructs-website/workshops/aws/prerequisites/)
+- [Prerequisites](/terraconstructs-playground/workshops/aws/prerequisites/)
 
-  - [AWS CLI](/terraconstructs-website/workshops/aws/prerequisites/awscli/)
-  - [AWS Account and User](/terraconstructs-website/workshops/aws/prerequisites/account/)
-  - [Node.js](/terraconstructs-website/workshops/aws/prerequisites/nodejs/)
-  - [IDE for your programming language](/terraconstructs-website/workshops/aws/prerequisites/ide/)
-  - [CDKTN CLI Toolkit](/terraconstructs-website/workshops/aws/prerequisites/toolkit/)
-  - [Terraform CLI](/terraconstructs-website/workshops/aws/prerequisites/terraform/)
+  - [AWS CLI](/terraconstructs-playground/workshops/aws/prerequisites/awscli/)
+  - [AWS Account and User](/terraconstructs-playground/workshops/aws/prerequisites/account/)
+  - [Node.js](/terraconstructs-playground/workshops/aws/prerequisites/nodejs/)
+  - [IDE for your programming language](/terraconstructs-playground/workshops/aws/prerequisites/ide/)
+  - [CDKTN CLI Toolkit](/terraconstructs-playground/workshops/aws/prerequisites/toolkit/)
+  - [Terraform CLI](/terraconstructs-playground/workshops/aws/prerequisites/terraform/)
 
-- [TypeScript Workshop](/terraconstructs-website/workshops/aws/typescript/)
+- [TypeScript Workshop](/terraconstructs-playground/workshops/aws/typescript/)
 
-- [Congrats!](/terraconstructs-website/workshops/aws/conclusion/)
+- [Congrats!](/terraconstructs-playground/workshops/aws/conclusion/)
 
-[Workshops](/terraconstructs-website/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)
+[Workshops](/terraconstructs-playground/workshops/)[TerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)
 
 # Prerequisites
 
@@ -30,12 +30,12 @@ On this page
 
 To perform this workshop, you'll need the following:
 
-- [AWS CLI](/terraconstructs-website/workshops/aws/prerequisites/awscli/)
-- [AWS Account and User](/terraconstructs-website/workshops/aws/prerequisites/account/)
-- [Node.js](/terraconstructs-website/workshops/aws/prerequisites/nodejs/)
-- [IDE for your programming language](/terraconstructs-website/workshops/aws/prerequisites/ide/)
-- [CDKTN CLI Toolkit](/terraconstructs-website/workshops/aws/prerequisites/toolkit/)
-- [Terraform CLI](/terraconstructs-website/workshops/aws/prerequisites/terraform/)
+- [AWS CLI](/terraconstructs-playground/workshops/aws/prerequisites/awscli/)
+- [AWS Account and User](/terraconstructs-playground/workshops/aws/prerequisites/account/)
+- [Node.js](/terraconstructs-playground/workshops/aws/prerequisites/nodejs/)
+- [IDE for your programming language](/terraconstructs-playground/workshops/aws/prerequisites/ide/)
+- [CDKTN CLI Toolkit](/terraconstructs-playground/workshops/aws/prerequisites/toolkit/)
+- [Terraform CLI](/terraconstructs-playground/workshops/aws/prerequisites/terraform/)
 
 Node.js is always required to use CDK, but all other language prerequisites are only required if building a CDK app in that specific language.
 
@@ -47,6 +47,6 @@ Click on the arrow to the right to continue to the first step.
 
 - [Install CDKTN tutorial in the CDKTN User Guide](https://cdktn.io/docs/tutorials/install)
 
-[PreviousTerraConstructs - AWS Intro Workshop](/terraconstructs-website/workshops/aws/)[NextAWS CLI](/terraconstructs-website/workshops/aws/prerequisites/awscli/)
+[PreviousTerraConstructs - AWS Intro Workshop](/terraconstructs-playground/workshops/aws/)[NextAWS CLI](/terraconstructs-playground/workshops/aws/prerequisites/awscli/)
 
 [Edit this page](https://github.com/terraconstructs/website/edit/main/content/workshops/en/aws/15-prerequisites/index.mdx)
