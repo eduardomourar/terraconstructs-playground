@@ -3,24 +3,34 @@
 // drive the command palette themselves.
 const vscode = require('vscode');
 
-async function activate() {
-	// await vscode.workspace.getConfiguration().update('window.menuBarVisibility', 'classic', vscode.ConfigurationTarget.Global);
-	await vscode.workspace.getConfiguration().update('window.menuBarVisibility', 'hidden', vscode.ConfigurationTarget.Global);
-	await vscode.workspace.getConfiguration().update('workbench.startupEditor', 'none', vscode.ConfigurationTarget.Global);
+// Settings that take effect immediately, no reload needed.
+const LIVE_SETTINGS = [
+	['window.menuBarVisibility', 'hidden'],
+	['workbench.startupEditor', 'none'],
+];
 
-	// Unlike the two settings above, these two only take effect after a
-	// reload in this build - but the value itself persists (this build's
-	// settings survive a reload, same browser/origin), so this only
-	// actually reloads once per browser profile, the very first time.
+// Settings that only take effect after a reload in this build - but the
+// value itself persists (this build's settings survive a reload on the
+// same origin), so applying these only actually reloads once per browser
+// profile, the very first time.
+const RELOAD_SETTINGS = [
+	['workbench.activityBar.location', 'hidden'],
+	['workbench.statusBar.visible', false],
+	['window.commandCenter', false],
+	['workbench.layoutControl.enabled', false],
+];
+
+async function activate() {
 	const config = vscode.workspace.getConfiguration();
-	const wantsActivityBarHidden = config.get('workbench.activityBar.location') !== 'hidden';
-	const wantsStatusBarHidden = config.get('workbench.statusBar.visible') !== false;
-	if (wantsActivityBarHidden || wantsStatusBarHidden) {
-		if (wantsActivityBarHidden) {
-			await config.update('workbench.activityBar.location', 'hidden', vscode.ConfigurationTarget.Global);
-		}
-		if (wantsStatusBarHidden) {
-			await config.update('workbench.statusBar.visible', false, vscode.ConfigurationTarget.Global);
+
+	for (const [key, value] of LIVE_SETTINGS) {
+		await config.update(key, value, vscode.ConfigurationTarget.Global);
+	}
+
+	const pendingReloadSettings = RELOAD_SETTINGS.filter(([key, value]) => config.get(key) !== value);
+	if (pendingReloadSettings.length > 0) {
+		for (const [key, value] of pendingReloadSettings) {
+			await config.update(key, value, vscode.ConfigurationTarget.Global);
 		}
 		await vscode.commands.executeCommand('workbench.action.reloadWindow');
 		return;
